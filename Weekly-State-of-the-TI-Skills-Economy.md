@@ -7,8 +7,8 @@
 
 ### 📝 Updates
 #### Added
-- TI Skills Network (TSN) launched August 3, 2025, as an initial collaboration hub for TIs; TSN has 173 followers.
-- CTF forum created September 18, 2025 to ensure a guaranteed, non-shadow-banning space for TIs.
+- [TI Skills Network (TSN) launched August 3, 2025](https://tiskillsnetwork.quora.com/To-get-things-started-List-your-top-three-skills-or-services-you-can-provide-This-way-other-TIs-can-know-if-they-shoul), as an initial collaboration hub for TIs; TSN has 173 followers.
+- CTF forum created September 18, 2025, to ensure a guaranteed, non-shadow-banning space for TIs.
 - Formal landing page launched: chargingthefuture.com.
 - Invite-only Signal groups established for real-time conversations.
 
@@ -17,8 +17,8 @@
 - Weekly townhall format: live townhall plus written synopsis and recording provided afterward.
 
 #### Fixed
-- Replaced Quora-dependent community after account deletion (Sept 14, 2025) by creating CTF forum to restore a stable, uncensored meeting place.
-- Addressed discoverability and continuity by building independent website, forum, and messaging groups.
+- Replaced Quora-dependent community after account deletion (Sept 14, 2025) by creating a CTF forum to restore a stable, uncensored meeting place.
+- Addressed discoverability and continuity by building an independent website, forum, and messaging groups.
 
 ### 🔍 Upcoming Focus
 - Migrate existing product features into the centralized app.chargingthefuture.com.

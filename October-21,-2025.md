@@ -1,5 +1,3 @@
-## October 21, 2025
-
 ### 🚀 Highlights
 - Launched Charging The Future (CTF) forum on Discourse as a permanent hub for the TI economy after the Quora account deletion.
 - Decided to consolidate all TI products into a single platform (app.chargingthefuture.com) with a $1/month subscription.

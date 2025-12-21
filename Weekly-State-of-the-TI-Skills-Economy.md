@@ -1,5 +1,4 @@
-## Weekly Update
-**Date: October 21, 2025**
+## Date: October 21, 2025**
 
 ### 🚀 Highlights
 - Launched Charging The Future (CTF) forum on Discourse as a permanent hub for the TI economy after the Quora account deletion.

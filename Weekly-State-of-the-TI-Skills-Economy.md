@@ -16,7 +16,7 @@ Welcome to the Weekly State of the TI Skills Economy!
 
 #### Changed
 - Chyme, our very own TI social audio app is available to test. If you have an Android device please download and test it out!
-<img src="images/screenshot-3.png" alt="Chyme Android app screenshot" width="500">
+<img src="images/screenshot-3.png" alt="Chyme Android app screenshot" width="300">
 
 
 #### Fixed
@@ -27,10 +27,10 @@ Welcome to the Weekly State of the TI Skills Economy!
 - Run Town Hall sessions on Signal and Chyme.
 
 ### 📊 App Stats
-<img src="images/screenshot-1.png" alt="Weekly app performance for week December 20-26, 2025" width="500">
+<img src="images/screenshot-1.png" alt="Weekly app performance for week December 20-26, 2025" width="600">
 
 ### 📊 Workforce Recruiter Stats
-<img src="images/screenshot-2.png" alt="As of Dec 27, 2025" width="500">
+<img src="images/screenshot-2.png" alt="As of Dec 27, 2025" width="600">
 
 Links:
 - Directory: https://app.chargingthefuture.com/apps/directory/public

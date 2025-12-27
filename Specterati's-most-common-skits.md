@@ -1,5 +1,3 @@
-# A post for each gang stalker game
-
 <!--
 Title: A post for each gang stalker game
 Slug: a-post-for-each-gang-stalker-game
@@ -8,15 +6,11 @@ Updated: 2025-11-08
 Excerpt: A reply post for each game they play. In no particular order.
 -->
 
-> A reply post for each game they play. In no particular order.
+A running list of each skit/entrapment scheme the Specterati use to slander and disrupt the life of Targeted Individuals. The TI Skills Economy works to mitigate the effects of each of their human rights violations and bring stability back to a Target's life.
 
-<p>A reply post for each game they play. In no particular order.</p>
+If you would like to use an interactive tool, find one here: https://www.chargingthefuture.com/look-ma-i-fixed-it. Nat Morris (https://app.chargingthefuture.com/apps/directory/public/bc6a5ef3-2226-4423-aee5-8356bec4a617 and https://www.quora.com/profile/Nat-Morris-12) created a list of questions to ask yourself to determine if you are a Target. I have modified and added to his questions to create the interactive web page.
 
----
-
-## Comments (12)
-
-### Comment #2 (2025-09-20)
+# Pretending to need your help
 
 <p>Pretending to need your help.</p>\n<p>With 40+ people in real time on foot and by car stalking you, plus the remote surveillance at no point does a gstalker need our help.</p>\n<p>They non-stop pretend have strangers needing help from me, in some bizarre game to record you “not helping.”</p>\n<aside class="onebox allowlistedgeneric" data-onebox-src="https://www.quora.com/profile/Farah-Brunache/With-40-people-in-real-time-on-foot-and-by-car-stalking-you-plus-the-remote-surveillance-at-no-point-does-a-gstalker-n?ch=15&amp;oid=232895723&amp;share=4b3cdc13&amp;srid=3UT8yW&amp;target_type=post">\n  <header class="source">\n      <img src="images/a-post-for-each-gang-stalker-game-comment-2-4606f976269d0d35c5c00e09c6ffc09715b3c07a.png" class="site-icon" alt="" data-dominant-color="B92B27" width="256" height="256">\n\n      <a href="https://www.quora.com/profile/Farah-Brunache/With-40-people-in-real-time-on-foot-and-by-car-stalking-you-plus-the-remote-surveillance-at-no-point-does-a-gstalker-n?ch=15&amp;oid=232895723&amp;share=4b3cdc13&amp;srid=3UT8yW&amp;target_type=post" target="_blank" rel="noopener">quora.com</a>\n  </header>\n\n  <article class="onebox-body">\n    \n\n<h3><a href="https://www.quora.com/profile/Farah-Brunache/With-40-people-in-real-time-on-foot-and-by-car-stalking-you-plus-the-remote-surveillance-at-no-point-does-a-gstalker-n?ch=15&amp;oid=232895723&amp;share=4b3cdc13&amp;srid=3UT8yW&amp;target_type=post" target="_blank" rel="noopener">Today I'm sitting in my car with my sunscreen up on the windshield so I don't...</a></h3>\n\n\n\n  </article>\n\n  <div class="onebox-metadata">\n    \n    \n  </div>\n\n  <div style="clear: both"></div>\n</aside>\n\n<aside class="onebox allowlistedgeneric" data-onebox-src="https://www.quora.com/What-is-gang-stalking/answer/Jessica-White-823?ch=15&amp;oid=133343847&amp;share=b5307734&amp;srid=5iAz5d&amp;target_type=answer">\n  <header class="source">\n      <img src="images/a-post-for-each-gang-stalker-game-comment-2-4606f976269d0d35c5c00e09c6ffc09715b3c07a.png" class="site-icon" alt="" data-dominant-color="B92B27" width="256" height="256">\n\n      <a href="https://www.quora.com/What-is-gang-stalking/answer/Jessica-White-823?ch=15&amp;oid=133343847&amp;share=b5307734&amp;srid=5iAz5d&amp;target_type=answer" target="_blank" rel="noopener">Quora</a>\n  </header>\n\n  <article class="onebox-body">\n    \n\n<h3><a href="https://www.quora.com/What-is-gang-stalking/answer/Jessica-White-823?ch=15&amp;oid=133343847&amp;share=b5307734&amp;srid=5iAz5d&amp;target_type=answer" target="_blank" rel="noopener">What is gang stalking?</a></h3>\n\n  <p>Answer (1 of 195): it’s an umbrella term for murder, rape, stalking hacking, phone bugs mail tampering, genetic harassment aND MURDERS. break ins, poisonings, forced suicides, electronic militaRY attacks, oppression, defamation, conspiracy, community...</p>\n\n\n  </article>\n\n  <div class="onebox-metadata">\n    \n    \n  </div>\n\n  <div style="clear: both"></div>\n</aside>\n
 

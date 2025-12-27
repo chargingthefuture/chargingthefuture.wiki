@@ -8,7 +8,7 @@ Excerpt: A reply post for each game they play. In no particular order.
 
 A running list of each skit/entrapment scheme the Specterati use to slander and disrupt the life of Targeted Individuals. The TI Skills Economy works to mitigate the effects of each of their human rights violations and bring stability back to a Target's life.
 
-If you would like to use an interactive tool, find one here: https://www.chargingthefuture.com/look-ma-i-fixed-it. Nat Morris (https://app.chargingthefuture.com/apps/directory/public/bc6a5ef3-2226-4423-aee5-8356bec4a617 and https://www.quora.com/profile/Nat-Morris-12) created a list of questions to ask yourself to determine if you are a Target. I have modified and added to his questions to create the interactive web page.
+If you would like to use an interactive tool to discover how we help Targeted Individuals, find one here: https://www.chargingthefuture.com/look-ma-i-fixed-it. Nat Morris (https://app.chargingthefuture.com/apps/directory/public/bc6a5ef3-2226-4423-aee5-8356bec4a617 and https://www.quora.com/profile/Nat-Morris-12) created a list of questions to ask yourself to determine if you are a Target. I have modified and added to his questions to create the interactive web page.
 
 # Pretending to need your help
 

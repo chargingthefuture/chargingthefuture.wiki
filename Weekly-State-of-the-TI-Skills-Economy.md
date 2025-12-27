@@ -2,6 +2,43 @@ Welcome to the Weekly State of the TI Skills Economy!
 
 ---
 
+## Week 11: December 27, 2025
+
+### 🚀 Highlights
+- Connect with me live on Signal or Chyme (Our very own Android app dedicated to social audio).
+- Focus this week: recruiting TIs for the Workforce — Directory and Workforce Recruiter in active use.
+
+### 📝 Updates
+#### Added
+- Continued additions to the Directory (now 36 TI profiles).
+- Encouraged use of Workforce Recruiter to locate skill gaps and trading opportunities.
+
+#### Changed
+- Bug fixes in web app (https://chargingthefuture.com)
+- Chyme, our TI social audio app is available to use and test
+
+#### Fixed
+- Corrected most weekly app metric calculations; remaining fixes pending for new users
+
+### 🔍 Upcoming Focus
+- Continue recruiting TI profiles to grow the workforce.
+- Run Town Hall sessions on Signal and Chyme.
+
+### 📊 App Stats
+![Weekly app performance for week December 20-26, 2025](images/screenshot-1.png)
+
+### 📊 Workforce Recruiter Stats
+![As of Dec 27, 2025](images/screenshot-2.png)
+
+### 🌟 Shoutouts
+- Thanks to everyone for submitting Directory profiles and reporting metric issues.
+
+Links:
+- Directory: https://app.chargingthefuture.com/apps/directory/public
+- Workforce Recruiter: https://app.chargingthefuture.com/apps/workforce-recruiter
+
+---
+
 ## Week 10: December 20, 2025
 
 ### 🚀 Highlights

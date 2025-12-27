@@ -6,19 +6,21 @@ Welcome to the Weekly State of the TI Skills Economy!
 
 ### 🚀 Highlights
 - Connect with me live on Signal or Chyme (Our very own Android app dedicated to social audio).
-- Focus this week: recruiting TIs for the Workforce — Directory and Workforce Recruiter in active use.
+    - Link to Download Chyme and sign in: https://app.chargingthefuture.com/apps/chyme.
+- Focus this week: finding more TIs to be included in the Directory: https://app.chargingthefuture.com/apps/directory/public.
 
 ### 📝 Updates
 #### Added
-- Continued additions to the Directory (now 36 TI profiles).
+- Add more profiles to the Directory (now 36 TI profiles).
 - Encouraged use of Workforce Recruiter to locate skill gaps and trading opportunities.
 
 #### Changed
-- Bug fixes in web app (https://chargingthefuture.com)
-- Chyme, our TI social audio app is available to use and test
+- Chyme, our very own TI social audio app is available to test. If you have an Android device please download and test it out!
+![Chyme Android app screenshot](images/screenshot-3.png)
+
 
 #### Fixed
-- Corrected most weekly app metric calculations; remaining fixes pending for new users
+- Corrected most weekly app metric calculations; remaining fixes pending for calculating new users but for the most part the stats are correct
 
 ### 🔍 Upcoming Focus
 - Continue recruiting TI profiles to grow the workforce.
@@ -30,12 +32,10 @@ Welcome to the Weekly State of the TI Skills Economy!
 ### 📊 Workforce Recruiter Stats
 ![As of Dec 27, 2025](images/screenshot-2.png)
 
-### 🌟 Shoutouts
-- Thanks to everyone for submitting Directory profiles and reporting metric issues.
-
 Links:
 - Directory: https://app.chargingthefuture.com/apps/directory/public
 - Workforce Recruiter: https://app.chargingthefuture.com/apps/workforce-recruiter
+- Download the Chyme Android app: https://app.chargingthefuture.com/apps/chyme
 
 ---
 

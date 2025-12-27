@@ -1,1 +1,372 @@
 Welcome to the Weekly State of the TI Skills Economy!
+
+---
+
+## Week 10: December 20, 2025
+
+### 🚀 Highlights
+- Final Twitch stream under handle "the1690s"; switching Town Halls to Signal next week.
+- Focus this week: recruiting TIs for the Workforce — Directory and Workforce Recruiter in active use.
+
+### 📝 Updates
+#### Added
+- Continued additions to the Directory (now 23 TI profiles).
+- Encouraged use of Workforce Recruiter to locate skill gaps and trading opportunities.
+
+#### Changed
+- Moving Town Halls off Twitch (delete "the1690s" account); temporary use of Signal while Chyme is fixed.
+- Weekly updates will emphasize the TI Skills Economy more than app technicals.
+
+#### Fixed
+- Corrected most weekly app metric calculations; remaining fixes pending for total users and new users (updated counts: last week had 4 new users, total 20).
+
+### 🔍 Upcoming Focus
+- Complete metric calculation fixes and update prior screenshots/posts.
+- Continue recruiting TI profiles to grow the workforce.
+- Run Town Hall sessions on Signal while Chyme stabilizes.
+
+### 📊 Quick Stats
+- Total tasks completed: 3 (Twitch account retirement plan, workforce recruiting progress, metric corrections started)
+- Key metrics achieved: Workforce size = 23; corrected last week's new users = 4, total users = 20 (final fixes pending)
+
+### 🌟 Shoutouts
+- Thanks to everyone for submitting Directory profiles and reporting metric issues.
+
+Links:
+- Directory: https://app.chargingthefuture.com/apps/directory/public
+- Workforce Recruiter: https://app.chargingthefuture.com/apps/workforce-recruiter
+- This post on Quora: https://tiskillsnetwork.quora.com/Town-Hall-12-20-2025-Every-Saturday-I-go-live-to-do-an-interactive-session-where-TIs-can-ask-questions-or-listen-to-up
+
+---
+
+## Week 9: December 13, 2025
+
+### 🚀 Highlights
+- Held Saturday Town Hall on Twitch to engage live with the TI community.
+- Shared weekly app and workforce stats for the TI Skills Economy.
+
+### 📝 Updates
+#### Added
+- Town Hall replay published (link shared).
+- Weekly app stats and Workforce Dashboard snapshot posted.
+
+#### Changed
+- N/A
+
+#### Fixed
+- N/A
+
+### 🔍 Upcoming Focus
+- Continue weekly Saturday Town Halls for live Q&A and support.
+- Monitor app and workforce stats to guide feature priorities and community needs.
+
+### 📊 Quick Stats
+- Total tasks completed: 1 (Town Hall + stats publication)
+- Key metrics achieved: Weekly app stats and Workforce Dashboard updated
+
+### 🌟 Shoutouts
+- Thanks to everyone who attended the Town Hall and contributed data to the workforce dashboard.
+
+Links:
+- Town Halls live: https://twitch.tv/the1690s
+- This post on Quora: https://tiskillsnetwork.quora.com/Town-Hall-Recap-12-13-2025-Today-s-Town-Hall-was-held-again-on-Twitch-Twitch-https-twitch-tv-the1690s-The-repl
+
+---
+
+## Week 8: December 6, 2025
+
+### 🚀 Highlights
+- Introduced Workforce Recruiter feature to map global TI skills distribution.
+- Continued Saturday Town Halls on Twitch for live Q&A and demos.
+
+### 📝 Updates
+#### Added
+- Workforce Recruiter — aggregates Directory data and charts skill distribution to identify customer opportunities and skill-trading hotspots.
+- Shared list of all services in the TI economy.
+
+#### Changed
+- N/A
+
+#### Fixed
+- N/A
+
+### 🔍 Upcoming Focus
+- Refine Workforce Recruiter visuals and data accuracy.
+- Use workforce and weekly app stats to prioritize features that meet community demand.
+- Continue scheduling Town Halls at varied times to reach global attendees.
+
+### 📊 Quick Stats
+- Total tasks completed: 1 (Workforce Recruiter introduced)
+- Key metrics achieved: Workforce and weekly TI Skills Economy app stats collected (see posts/graphics)
+
+### 🌟 Shoutouts
+- Thanks to community members contributing data to the Directory and sharing app stats.
+
+Links:
+- Town Halls live: https://twitch.tv/the1690s
+- Services list: Services of the TI economy
+- Quora recap: https://tiskillsnetwork.quora.com/Today-s-Town-Hall-Recap-https-chargingthefuture-discourse-group-t-weekly-state-of-the-ti-economy-town-halls-136-11-u
+
+---
+
+## Week 7: November 29, 2025
+
+### 🚀 Highlights
+- Launched GentlePulse meditation mini-app (ready for use).
+- Continued regular Saturday Town Halls on Twitch to support live Q&A.
+
+### 📝 Updates
+#### Added
+- Gent lePulse mini-app released: https://chargingthefuture.discourse.group/t/gentlepulse-meditation-app-is-ready/184?u=farah
+
+#### Changed
+- Research mini-app renamed to **CompareNotes** (still in development).
+
+#### Fixed
+- N/A
+
+### 🔍 Upcoming Focus
+- Finish development and testing of CompareNotes.
+- Continue Saturday Twitch Town Halls; collect preferred attendee times/timezones to improve live access.
+
+### 📊 Quick Stats
+- Total tasks completed: 1 (GentlePulse launch)
+- Key metrics achieved: GentlePulse live; CompareNotes renamed and in progress
+
+### 🌟 Shoutouts
+- Thanks to contributors who helped get GentlePulse ready.
+
+Links:
+- Town Halls live: https://twitch.tv/the1690s
+- TI economy app: https://app.chargingthefuture.com
+- Quora recap: https://tiskillsnetwork.quora.com/It-is-Town-Hall-Saturday-Town-Hall-Recap-11-29-2025-To-join-the-Town-Halls-live-go-to-https-twitch-tv-the1690s-I
+
+---
+
+## Week 6: November 22, 2025
+
+### 🚀 Highlights
+- Town Hall replay posted despite livestream issues; walkthrough of entire app.
+- Major milestone: introduced several new mini-app concepts and roadmap for short feature videos.
+
+### 📝 Updates
+#### Added
+- New mini-apps announced:
+  - **TrustTransport** — ride service for TIs.
+  - **MechanicMatch** — locate trusted TI mechanics.
+  - **LostMail** — community reporting of tampered mail.
+- Shared Town Hall replay on Twitch and Quora.
+
+#### Changed
+- Shift to producing 30-second (or shorter) feature videos to showcase individual features.
+
+#### Fixed
+- N/A — livestream screen-share issues noted; will continue iterating.
+
+### 🔍 Upcoming Focus
+- Produce short demo videos for each feature.
+- Develop future mini-apps: Research (collaborative TI knowledge) and GentlePulse (meditation).
+- Improve Twitch screen-share workflow and schedule Town Halls to fit attendees' time zones.
+
+### 📊 Quick Stats
+- Total tasks completed: 1 (Town Hall replay + feature announcements)
+- Key metrics achieved: 1-hour app walkthrough recorded; new mini-app concepts defined
+
+### 🌟 Shoutouts
+- Thanks to attendees who joined the Town Hall and those sharing the replay on Quora.
+
+Links:
+- Twitch replay: TI Economy Townhall - the1690s on Twitch
+- This post on Quora: https://tiskillsnetwork.quora.com/Today-s-Town-hall-was-janky-Here-is-the-replay-https-www-twitch-tv-videos-2625294036-I-have-not-figured-out-how-to
+
+---
+
+## Week 5: November 15, 2025
+
+Date: December 21, 2025
+
+### 🚀 Highlights
+- Began planning TI meetups and economy collaborations.
+
+### 📝 Updates
+#### Added
+- Initial planning for in-person/virtual TI meetups.
+- Outreach channels noted (Twitch livestream, Quora recap).
+
+#### Changed
+- N/A — planning phase only.
+
+#### Fixed
+- N/A
+
+### 🔍 Upcoming Focus
+- Finalize meetup plans and collaboration format.
+- Collect preferred livestream times/timezones for Twitch sessions.
+- Share meetup details and sign-up links with the community.
+
+### 📊 Quick Stats
+- Total tasks completed: 1 (kickoff planning)
+- Key metrics achieved: Meetup planning initiated
+
+### 🌟 Shoutouts
+- Thanks to community members engaging on Quora and Signal for supporting meetup planning.
+
+Links:
+- Join TI economy: https://accounts.app.chargingthefuture.com/sign-up
+- Group chat (optional): Signal Messenger Group
+- Quora recap: https://tiskillsnetwork.quora.com/Townhall-11-15-2025-Recap
+- Twitch livestream: https://twitch.tv/the1690s
+
+---
+
+## Week 4: November 8, 2025
+
+### 🚀 Highlights
+- Held an all-day town hall on November 8, 2025 (recap).
+- Main focus this week: hosting infrastructure update to reduce costs.
+
+### 📝 Updates
+#### Added
+- Several new features implemented (not yet ready for public use).
+
+#### Changed
+- Updated hosting infrastructure to lower operational costs and keep the app affordable for users.
+
+#### Fixed
+- N/A — no specific fixes reported this week.
+
+### 🔍 Upcoming Focus
+- Complete testing and readiness checks for the new features.
+- Announce new features once fully tested and ready.
+- Schedule next livestream/town hall at times that work best for attendees.
+
+### 📊 Quick Stats
+- Total tasks completed: 1 (hosting infrastructure update)
+- Key metrics achieved: Reduced hosting costs (percentage TBD after analysis)
+
+### 🌟 Shoutouts
+- Thanks to everyone involved in the hosting update and feature development.
+
+Note: Requesting preferred times and timezones from attendees to better schedule next Saturday's livestream.
+
+---
+
+## Week 3: November 1, 2025
+
+### 🚀 Highlights
+- Launched Directory mini-app and consolidated Signal chat links into a single access page.
+- SocketRelay public-sharing added to increase reach for urgent requests.
+
+### 📝 Updates
+#### Added
+- Chat Groups page: single page listing all invite-only Signal chats with simple request workflow.
+- Directory mini-app: profiles with up to 3 skills, optional public sharing and shareable profile links (public directory: https://app.chargingthefuture.com/apps/directory/public).
+- SocketRelay public share URLs: public feed (https://app.chargingthefuture.com/apps/socketrelay/public) and per-request links for sharing.
+
+#### Changed
+- Continued consolidation into the TI economy super-app for unified access (multiple mini-apps under one login).
+- Switched primary live-streaming to Twitch for flexibility; live sessions remain ad-hoc across time zones.
+- Added dark mode and other minor UI refinements.
+
+#### Fixed
+- Streamlined discovery by centralizing Signal group links to reduce confusion and join friction.
+- Improved SocketRelay to enable faster, more public resource requests vs. the slower Discourse "Craigslist" tag.
+
+### 🔍 Upcoming Focus
+- Collect feedback on Directory, Chat Groups page, and SocketRelay public sharing to refine privacy and moderation controls.
+- Monitor Twitch livestream engagement and consider format tweaks to increase meaningful interaction.
+- Continue incremental UI improvements and add requested mini-apps based on community input.
+
+### 📊 Quick Stats
+- Total tasks completed: 3 major launches/updates (Chat Groups page, Directory, SocketRelay public sharing) + UI tweaks
+- Key metrics achieved: public Directory and SocketRelay public feeds live; Twitch streaming tested; shareable links enabled
+
+### 🌟 Shoutouts
+- Thanks to community members who continue to support live sessions and provide real-world assistance through SocketRelay.
+- Appreciation for early adopters testing Directory profiles and public-sharing workflows.
+
+Links
+- App: app.chargingthefuture.com
+- Public Directory: https://app.chargingthefuture.com/apps/directory/public
+- SocketRelay public feed: https://app.chargingthefuture.com/apps/socketrelay/public
+- Twitch: https://www.twitch.tv/the1690s
+
+---
+
+## Week 2: October 25, 2025
+
+### 🚀 Highlights
+- First TI Economy Town Hall held successfully with day-long live availability for real-time interaction.
+- Launched TI economy super-app redesign, consolidating multiple services under a single login.
+
+### 📝 Updates
+#### Added
+- SupportMatch (reintroduced inside the super-app) — paired accountability and emotional-support matches (double opt-in, not a dating service).
+- LightHouse — housing service for TIs (short/long-term rentals, communal/gated-style living options).
+- SocketRelay — quick transactional help/offer feature (140-character requests + one-click responses).
+- Sleep Stories — psyop-free sleep/meditation audio content tailored for the community.
+
+#### Changed
+- App model moved from separate apps per feature to one unified super-app (single login for entire TI economy).
+- Town hall format adjusted to all-day availability rather than a fixed scheduled broadcast to reduce disruption risk.
+
+#### Fixed
+- Restored and redesigned SupportMatch inside the new super-app after prior standalone release and removal.
+- Introduced SocketRelay to provide a simpler, faster alternative to the slower Discourse "Craigslist" tag for item/help exchanges.
+
+### 🔍 Upcoming Focus
+- Gather feedback on new features (SocketRelay, LightHouse, SupportMatch) to refine trust and moderation flows.
+- Consider splitting Signal chat groups to avoid mass notification spamming during live sessions.
+- Continue expanding housing options and community resources; promote invite-code registration flow.
+
+### 📊 Quick Stats
+- Total tasks completed: 4 major feature launches/changes (SupportMatch relaunch, super-app redesign, SocketRelay, Sleep Stories)
+- Key metrics achieved: 15-minute town hall audio recording published; initial housing/community host secured; quick peer-to-peer jacket replacement demonstrated platform value
+
+### 🌟 Shoutouts
+- Thanks to community members who provided immediate assistance (mailed jacket/coat), demonstrating rapid mutual aid.
+- Appreciation for early adopters who joined the Signal town hall and testers of new app features.
+
+Links & Access
+- App: app.chargingthefuture.com (invite-code required — DM on Discourse, Quora, or Signal)
+- Signal group details: www.sleek.bio/farah
+- Town hall audio (15 min): https://chargingthefuture.wistia.com/medias/fp4q4pf8d0
+
+---
+
+## Week 1: October 21, 2025
+
+### 🚀 Highlights
+- Launched Charging The Future (CTF) forum on Discourse as a permanent hub for the TI economy after the Quora account deletion.
+- Decided to consolidate all TI products into a single platform (app.chargingthefuture.com) with a $1/month subscription.
+
+### 📝 Updates
+#### Added
+- [TI Skills Network (TSN) launched August 3, 2025](https://tiskillsnetwork.quora.com/To-get-things-started-List-your-top-three-skills-or-services-you-can-provide-This-way-other-TIs-can-know-if-they-shoul), as an initial collaboration hub for TIs; TSN has 173 followers.
+- CTF forum created September 18, 2025, to ensure a guaranteed, non-shadow-banning space for TIs.
+- Formal landing page launched: chargingthefuture.com.
+- Invite-only Signal groups established for real-time conversations.
+
+#### Changed
+- Shifted strategy from building separate apps and logins per product to a single centralized platform (app.chargingthefuture.com) with one login and unified ecosystem.
+- Weekly townhall format: live townhall plus written synopsis and recording provided afterward.
+
+#### Fixed
+- Replaced Quora-dependent community after account deletion (Sept 14, 2025) by creating a CTF forum to restore a stable, uncensored meeting place.
+- Addressed discoverability and continuity by building an independent website, forum, and messaging groups.
+
+### 🔍 Upcoming Focus
+- Migrate existing product features into the centralized app.chargingthefuture.com.
+- Roll out unified login and subscription flow ($1/month).
+- Continue weekly townhalls (live + recorded) and provide written synopses.
+
+### 📊 Quick Stats
+- Total tasks completed: 6 (TSN launch, CTF forum creation, landing page, Signal groups, product consolidation decision, townhall format established)
+- Key metrics achieved: TSN followers = 173; CTF forum views (30 days) = 1,700; TSN content views = 10,000
+
+### 🌟 Shoutouts
+- Thanks to the TSN followers and the community member who inspired SupportMatch and prompted the move to a dedicated forum.
+
+For The Love of Humanity
+
+~ Farah

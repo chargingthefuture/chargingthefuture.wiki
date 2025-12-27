@@ -7,7 +7,7 @@ Welcome to the Weekly State of the TI Skills Economy!
 ### 🚀 Highlights
 - Connect with me live on Signal or Chyme (Our very own Android app dedicated to social audio).
     - Link to Download Chyme and sign in: https://app.chargingthefuture.com/apps/chyme.
-    - This is the direct link to today's live social audio room: https://app.chargingthefuture.com/apps/chyme/room/43d5333a-1c86-462a-b600-7fbb3ccca285
+    - This is the landing page to today's live social audio room: https://app.chargingthefuture.com/apps/chyme/room/43d5333a-1c86-462a-b600-7fbb3ccca285. I will leave the room open - join anytime.
 - Focus this week: finding more TIs to be included in the Directory: https://app.chargingthefuture.com/apps/directory/public.
 
 ### 📝 Updates

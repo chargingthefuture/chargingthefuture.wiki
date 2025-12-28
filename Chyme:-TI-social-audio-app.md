@@ -27,3 +27,6 @@ Social audio platforms connect people in live, drop-in audio “rooms” where c
 3. Listener taps “raise hand” → moderator sees request and can promote to speaker.
 4. Moderators manage conversation (mute speakers, demote to listener, remove users).
 5. Room ends or user leaves; no persistent recording (real-time ephemeral audio).
+
+Post on Quora
+https://tiskillsnetwork.quora.com/Marketing-page-of-the-Chyme-room-I-created-for-today-s-Town-Hall-https-app-chargingthefuture-com-apps-chyme-room-43d

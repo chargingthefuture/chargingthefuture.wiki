@@ -4,5 +4,7 @@ I made an interactive webpage that lists these common issues and how the TI Skil
 
 https://www.chargingthefuture.com/look-ma-i-fixed-it
 
+<img width="1920" height="1332" alt="screencapture-chargingthefuture-look-ma-i-fixed-it-2025-12-28-13_35_35" src="https://github.com/user-attachments/assets/c9506a8f-9b1c-458e-8c29-cea00379f85f" />
+
 Post on Quora
 https://tiskillsnetwork.quora.com/Nat-Morris-https-www-quora-com-profile-Nat-Morris-12-did-a-great-write-up-that-lists-the-most-common-things-the-Sp

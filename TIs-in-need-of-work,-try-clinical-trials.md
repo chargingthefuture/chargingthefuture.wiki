@@ -18,5 +18,7 @@ Here’s an example: https://iconstudies.com/All-Clinical-Research-Studies. As y
 
 I have done one study so far. Interestingly, the study I did did not involve medication. Rather I did an exercise, and at intervals they measured my vitals. Clinical trials are contract work. However, you can achieve the same results as a 9-to-5 job if you budget correctly. Reach out to me with questions.
 
-And I did a more detailed write-up on clinical trials here: 
+And I did a more detailed write-up on clinical trials here: https://github.com/chargingthefuture/mono/wiki/Overview-of-clinical-trials
 
+On Quora
+https://tiskillsnetwork.quora.com/How-does-one-maintain-employment-as-a-Targeted-Individual-Consider-healthy-volunteer-clinical-trials-The-most-I-have

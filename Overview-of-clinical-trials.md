@@ -1,5 +1,3 @@
-# General Rundown of Clinical Trials
-
 <!--
 Title: General Rundown of Clinical Trials
 Slug: general-rundown-of-clinical-trials

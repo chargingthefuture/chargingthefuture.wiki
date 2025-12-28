@@ -1,23 +1,20 @@
-A secure, invite-only platform designed specifically for survivors, offering essential services and support with dignity, privacy, and respect.
+An invite-only platform designed specifically for survivors of human trafficking, offering essential services and support with dignity, privacy, and respect.
 
 ## Meta Description (150-160 characters)
-Secure, invite-only platform for human trafficking survivors. Access 12+ essential services including housing, transportation, job search, and community support in one unified app.
+Invite-only platform for human trafficking survivors. Access 12+ essential services, including housing, transportation, job research, and community support in one unified app.
 
 ## Tagline
 World's First Psyop-Free TI Economy
 
-## One-Line Description
-A secure, invite-only super app platform providing essential services and support for human trafficking survivors with dignity, privacy, and respect.
-
 ## Brief Overview (2-3 sentences)
-The Psyop-Free Economy is a comprehensive super app built exclusively for human trafficking survivors. Operating like WeChat's mini-app ecosystem, it provides 12+ essential services—from housing and transportation to job search and community support—all accessible through a single secure account. Every feature is designed with trauma-informed principles, WCAG AAA accessibility standards, and user privacy as top priorities.
+The TI Skills Economy is a comprehensive super app built exclusively for human trafficking survivors. Operating like WeChat's mini-app ecosystem, it provides 12+ essential services—from housing and transportation to job research and community support—all accessible through a single account. Every feature is designed with trauma-informed principles, WCAG AAA accessibility standards, and user privacy as top priorities.
 
 ## Value Proposition
-- **12+ Essential Services** in one secure platform
-- **Invite-Only Access** for community safety
-- **Trauma-Informed Design** with WCAG AAA accessibility
-- **Complete Privacy Control** with full account deletion
-- **Community-Driven** by and for survivors
+- 12+ Essential Services in one secure platform
+- Invite-Only Access for community safety
+- Trauma-Informed Design with WCAG AAA accessibility
+- Complete Privacy Control with full account deletion
+- Community-Driven by and for survivors
 
 ## Service Categories
 
@@ -42,25 +39,22 @@ The Psyop-Free Economy is a comprehensive super app built exclusively for human 
 - Mail Incident Tracking (LostMail)
 
 ## Key Differentiators
-1. **Super App Architecture**: All services in one place, one account
-2. **Survivor-Focused**: Built specifically for this community
-3. **Privacy-First**: Complete data control and anonymization
-4. **Accessibility**: WCAG AAA compliant, trauma-informed design
-5. **Safety**: Invite-only, comprehensive moderation tools
-6. **Free to Use**: All services available at no cost
+1. Super App Architecture: All services in one place, one account
+2. Survivor-Focused: Built specifically for this community
+3. Privacy-First: Complete data control and anonymization
+4. Accessibility: WCAG AAA-compliant, trauma-informed design
+5. Safety: Invite-only, comprehensive moderation tools
 
 ---
 
 ## Overview
 
-This Psyop-Free Skills Economy is a comprehensive super app platform built exclusively for human trafficking survivors. Operating like WeChat's mini-app ecosystem, it provides a unified, secure environment where survivors can access multiple essential services through a single account. Each service operates as an independent mini-app while sharing core platform functionalities, ensuring seamless integration and consistent user experience.
-
-**Key Values:**
-- **Safety First**: Invite-only access with robust security measures
-- **Privacy by Design**: End-to-end encryption and data protection
-- **Trauma-Informed**: WCAG AAA accessibility standards, no overwhelming animations
-- **Dignity & Respect**: User-controlled data, complete account deletion options
-- **Community-Driven**: Built by and for survivors
+Key Values:
+- Safety First: Invite-only access with robust security measures
+- Privacy by Design: End-to-end encryption and data protection
+- Trauma-Informed: WCAG AAA accessibility standards, no overwhelming animations
+- Dignity & Respect: User-controlled data, complete account deletion options
+- Community-Driven: Built by and for survivors
 
 ---
 
@@ -84,7 +78,7 @@ This Psyop-Free Skills Economy is a comprehensive super app platform built exclu
 ### User Experience
 - Unified dashboard for all services
 - Single sign-on across all mini-apps
-- Real-time messaging and notifications
+- Real-time messaging
 - Payment tracking and management
 - Comprehensive admin tools
 - Announcement system for each service
@@ -95,7 +89,7 @@ This Psyop-Free Skills Economy is a comprehensive super app platform built exclu
 
 ### SupportMatch
 **Accountability Partner Matching**
-A partner matching platform featuring monthly partnership cycles, real-time messaging, and robust safety features. Connect with accountability partners for mutual support and growth.
+A partner matching platform featuring monthly partnership cycles, real-time messaging, and robust safety features. Find with accountability partners for mutual support and growth.
 
 ### LightHouse
 **Safe Housing & Accommodations**
@@ -118,8 +112,8 @@ Find what you need or help others get the goods and services they request. A com
 Find talented individuals to collaborate with. Build your professional profile and connect with others who share your skills and interests.
 
 ### Workforce Recruiter
-**Job Search & Career Tracking**
-Track your job search progress, manage applications, and connect with employment opportunities. Build your professional profile and track your career journey with comprehensive recruitment analytics.
+**Job research**
+Review the collective skillset of the TI Skills Economy and find or expand your career amongst TIs
 
 ### LostMail
 **Mail Incident Reporting**
@@ -139,7 +133,7 @@ Join private or public audio rooms for voice conversations. Secure, encrypted, a
 
 ### Chat Groups
 **Real-Time Communication**
-Access Signal.org group links for real-time chats with trusted individuals. Public listing of active groups with admin management interface.
+Access Signal.org group links for real-time chats with trusted individuals.
 
 ---
 
@@ -172,7 +166,7 @@ Access Signal.org group links for real-time chats with trusted individuals. Publ
 ## Call to Action
 
 **For Survivors:**
-This platform is invite-only. If you have received an invitation, you can create an account and begin accessing services immediately. All services are designed with your safety and privacy as the top priority.
+This platform is to facilitate our exit from the psyop. Join today to achieve autonomy and thrive.
 
 ---
 
@@ -184,20 +178,3 @@ This platform is invite-only. If you have received an invitation, you can create
 - **Transparent Policies**: Clear terms of service and privacy policies
 - **Admin Oversight**: Comprehensive moderation tools and safety reporting
 - **Regular Security Audits**: Ongoing security improvements and updates
-
----
-
-## Releases
-
-The platform uses GitHub Actions for automated builds and releases. When a new release is created on GitHub, the workflow automatically:
-
-- Builds the application with all dependencies
-- Runs type checking and tests
-- Creates a Docker image for deployment
-- Uploads build artifacts to the GitHub release
-
-### Release Process
-
-1. **Automatic Builds**: Every push to `main` triggers a build and test run
-2. **Release Creation**: Create a new release on GitHub to generate deployable artifacts
-3. **Docker Deployment**: The Docker image can be deployed to Railway or any Docker-compatible platform

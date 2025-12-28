@@ -2,7 +2,9 @@ The Discourse blog I created at https://chargingthefuture.discourse.group was cl
 
 Here are all the official channels:
 
-* https://chargingthefuture.com (including https://app.chargingthefuture.com)
-* https://github.com/chargingthefuture
-* https://sleek.bio/farah
-* https://tiskillsnetwork.quora.com
+* Website: https://chargingthefuture.com
+* App: https://app.chargingthefuture.com)
+* Blog: https://github.com/chargingthefuture/mono/wiki
+* Code: https://github.com/chargingthefuture
+* Link in Bio: https://sleek.bio/farah
+* Quora: https://tiskillsnetwork.quora.com

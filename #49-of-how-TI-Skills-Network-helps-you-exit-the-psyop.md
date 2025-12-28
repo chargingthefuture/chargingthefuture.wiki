@@ -1,4 +1,4 @@
-I have listed, with the help of [Nat Morris](https://www.quora.com/profile/Nat-Morris-12), 50 things the Speceterati do as part of their torturing of humanity. And the TI Skills Network “fixes” each one.
+I have listed, with the help of [Nat Morris](https://app.chargingthefuture.com/apps/directory/public/bc6a5ef3-2226-4423-aee5-8356bec4a617), 50 things the Speceterati do as part of their torturing of humanity. And the TI Skills Network “fixes” each one.
 
 Here is #49
 

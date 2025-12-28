@@ -2,7 +2,7 @@ The goal of the TI Skills Economy is to unite the ~5 million TIs. There are enou
 
 I, Farah, am the creator of the app. But I am not the "leader" of any kind. Every TI has the full autonomy to use the TI Skills Economy app as a marketplace to connect with TIs to exchange what they need and want. And I will accept feedback on how to improve this facilitation. I will not deny any TI use of the platform - barring egregious behavior. In fact, you are not required to exchange anything with me or interact with me. It is a peer-to-peer marketplace.
 
-In your specific case, it appears that you will use two/three particular features/services/mini-apps found at https://app.chargingthefuture.com. That is Directory, Workforce Recruiter, and Socket Relay.
+The following highlights three of the mini-apps/services available: Directory, Workforce Recruiter, and Socket Relay.
 
 Directory - create a skills profile. List all your talents, skills, and work experience in a Directory listing. Why? Now the ~5 million TIs globally can search for other TIs to exchange or do business with. For example, say you are a vet. The Speceterati will poison and torture a TI's pet. They will need to find someone who is not part of the psyop. You list in your profile that you are a vet. And now other TIs can contact you directly and pay you or barter for pet care.
 

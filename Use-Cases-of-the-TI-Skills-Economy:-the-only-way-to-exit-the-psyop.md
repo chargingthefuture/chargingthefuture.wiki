@@ -14,6 +14,7 @@ Workforce Recruiter Scenario one: "I am a 19-year-old TI. I am at a loss because
 Workforce Recruiter Scenario two: "I am a mechanic who owns my own shop. The Spectearti mobbed my business - I lost all my customers, they stole all my tools, and I had to lose the shop as I could no longer afford it." Use Workforce Recruiter to rebuild your business. Find where TIs need a mechanic and find apprentices or employees - people with skills that match up to mechanics and shop workers.
 
 SocketRelay - The "Craigslist for TIs." It is a modern take on Craigslist for TIs. Keeping it high touch and transactional (to eliminate perps as fast as possible). Any TI can make a post requesting something or offering something.
+
 Scenario one (and this is real -- happened to me): The Specerati stole all my clothes, including my underwear. It is now winter, and I have no coat or money to buy one. I posted this fact. Another TI, at their expense, mailed me a winter coat.
 
 SocketRelay Scenario two: The mechanic above needs tools to get their new mechanic shop up and running. This time around, the mechanic will do mobile car repair. They make a post on SocketRelay asking for tool donations, OR they will pay for some of the tools.

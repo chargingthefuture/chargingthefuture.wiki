@@ -13,7 +13,7 @@ UPDATED December 28, 2025
 * LightHouse: Find safe accommodations and escape dangerous living situations | https://app.chargingthefuture.com/apps/lighthouse
 > > <img width="400" alt="screencapture-app-chargingthefuture-apps-lighthouse-2025-12-28-12_54_53" src="https://github.com/user-attachments/assets/343673a4-85ec-4685-8385-1f199e9eba55" />
 
-* TrustTransport: "Get safe rides to avoid public harassment and surveillance | https://app.chargingthefuture.com/apps/trusttransport
+* TrustTransport: Get safe rides to avoid public harassment and surveillance | https://app.chargingthefuture.com/apps/trusttransport
 > > <img width="400" alt="screencapture-app-chargingthefuture-apps-trusttransport-2025-12-28-12_53_40" src="https://github.com/user-attachments/assets/4cb8e028-9fd7-4fc3-be4e-1a76b22a28d1" />
 
 * MechanicMatch: Connect with trusted mechanics when your car breaks down or is tampered with | https://app.chargingthefuture.com/apps/mechanicmatch

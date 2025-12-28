@@ -4,7 +4,7 @@ https://app.chargingthefuture.com/apps/chyme/room/43d5333a-1c86-462a-b600-7fbb3c
 
 <img width="400" alt="screencapture-app-chargingthefuture-apps-chyme-room-43d5333a-1c86-462a-b600-7fbb3ccca285-2025-12-28-13_03_58" src="https://github.com/user-attachments/assets/94bf4fcf-e936-48db-9974-b3ce3cc945cf" />
 
-All members of the TI Skills Economy have access to this dedicated app. And you can host your own rooms!
+All members of the TI Skills Economy have access to this dedicated Android app. And you can host your own rooms!
 
 # Chyme is a Clubhouse-style social audio Android app.
 

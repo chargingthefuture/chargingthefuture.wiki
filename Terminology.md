@@ -1,5 +1,3 @@
-# Dictionary | Terminology
-
 <!--
 Title: Dictionary | Terminology
 Slug: dictionary-terminology

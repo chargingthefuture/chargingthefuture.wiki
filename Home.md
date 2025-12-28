@@ -1,6 +1,6 @@
 # Welcome to the world's first psyop-free TI economy wiki!
 
-## Here are all the official channels:
+## Here are the official channels:
 
 * Website: https://chargingthefuture.com
 * App: https://app.chargingthefuture.com

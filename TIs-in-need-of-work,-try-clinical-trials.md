@@ -1,5 +1,3 @@
-# TIs in need of work, try clinical trials
-
 <!--
 Title: TIs in need of work, try clinical trials
 Slug: tis-in-need-of-work-try-clinical-trials

@@ -21,6 +21,6 @@ UPDATED December 28, 2025
 * GentlePulse: Manage stress, anxiety, and wellness when dealing with constant harassment | https://app.chargingthefuture.com/apps/gentlepulse
 * Chyme: Social audio conversations away from perps | https://app.chargingthefuture.com/apps/chyme
 * Chat Groups: Connect with others experiencing similar situations in real-time chats via Signal | https://app.chargingthefuture.com/apps/chatgroups
-<img width="828" height="912" alt="screencapture-app-chargingthefuture-apps-chatgroups-2025-12-28-12_40_58" src="https://github.com/user-attachments/assets/793964e3-dd00-4328-8912-5dac485f59fd" />
+<img width="500" alt="screencapture-app-chargingthefuture-apps-chatgroups-2025-12-28-12_40_58" src="https://github.com/user-attachments/assets/793964e3-dd00-4328-8912-5dac485f59fd" />
 
 * LostMail: Track mail tampering, loss, and delays with detailed incident reports | https://app.chargingthefuture.com/apps/lostmail

@@ -1,7 +1,7 @@
 ### Introduction
 * [Getting Started](https://github.com/chargingthefuture/mono/wiki/Getting-Started)
 * [Insights](https://github.com/chargingthefuture/mono/wiki/insights)
-* [Weekly State of the TI Skills Economy](https://github.com/chargingthefuture/mono/wiki/weekly-state-of-the-ti-skills-economy-town-halls)
+* [Weekly State of the TI Skills Economy](https://github.com/chargingthefuture/mono/wiki/Weekly-State-of-the-TI-Skills-Economy)
 
 ***
 
@@ -45,6 +45,8 @@ Connect with trusted mechanics when your car breaks down or is tampered with
 ### LostMail:
 Track mail tampering, loss, and delays with detailed incident reports
 * []()
+
+***
 
 ### SocketRelay
 Get items through our community when stores are problematic

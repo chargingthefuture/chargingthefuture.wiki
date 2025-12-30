@@ -1,3 +1,3 @@
 # Insights
 
-* [Problem #49](#49-of-how-TI-Skills-Network-helps-you-exit-the-psyop.md)
+* [Problem #49](https://github.com/chargingthefuture/mono/wiki/%2349-of-how-TI-Skills-Network-helps-you-exit-the-psyop)

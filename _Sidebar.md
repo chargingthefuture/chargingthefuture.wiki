@@ -1,35 +1,67 @@
 ### Introduction
-* [Getting Started](guide/getting-started.md)
+* [Getting Started](https://github.com/chargingthefuture/mono/wiki/Getting-Started)
+* [Insights]()
+* [Weekly State of the TI Skills Economy](https://github.com/chargingthefuture/mono/wiki/weekly-state-of-the-ti-skills-economy-town-halls)
 
 ***
 
-### Running HHVM
-* [Packages](http://docs.hhvm.com/hhvm/installation/introduction#prebuilt-packages)
-* [Compiling](http://docs.hhvm.com/hhvm/installation/building-from-source)
-* [Mirrors](http://docs.hhvm.com/hhvm/installation/linux#mirrors)
-* [Release Schedule](http://docs.hhvm.com/hhvm/installation/release-schedule)
+### Chat Groups
+Connect with others experiencing similar situations in real-time chats via Signal
+* []()
 
 ***
 
-### Documentation
-* [User Manual](http://docs.hhvm.com/hhvm/)
-* [[Production Users | Users]]
-* [[Supported Extensions | Extensions]]
-* [[FastCGI | FastCGI]]
-* [[FAQ | FAQ]]
-* [[License | License]]
+### Chyme
+Social audio conversations away from perps
+* []()
+
+### CompareNotes:
+Document patterns, incidents, and share evidence with the community
+* []()
+***
+
+### Directory
+Build genuine professional connections away from manipulation
+* []()
+***
+
+### GentlePulse:
+Manage stress, anxiety, and wellness when dealing with constant harassment
+* []()
+
+***
+### LightHouse
+Find safe accommodations and escape dangerous living situations
+* []()
 
 ***
 
-### Problems with HHVM
-* [[How to Report Issues | How to Report Issues]]
-* [[Reporting Crashes | Reporting Crashes]]
-* [[Human Timeouts | Human Timeouts]]
+### MechanicMatch
+Connect with trusted mechanics when your car breaks down or is tampered with
+* []()
 
 ***
 
-### Advanced
-* [INI Settings](http://docs.hhvm.com/hhvm/configuration/INI-settings)
-* [[Performance Tuning | Performance Tuning]]
-* [[Profiling | Profiling]]
-* [[Building Extensions | Extension API]]
+### LostMail:
+Track mail tampering, loss, and delays with detailed incident reports
+* []()
+
+### SocketRelay
+Get items through our community when stores are problematic
+* []()
+***
+
+### SupportMatch
+Find accountability partners who understand
+* []()
+
+***
+### TrustTransport
+Get safe rides to avoid public harassment and surveillance
+* []()
+
+***
+
+### Workforce Recruiter
+Review the collective skillsets of the TI Skills Economy and find or expand your career amongst TIs
+* [Inferring Occupations](http://docs.hhvm.com/hhvm/configuration/INI-settings)

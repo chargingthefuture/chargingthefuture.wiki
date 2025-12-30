@@ -11,4 +11,3 @@ Screenshot of Workforce Recruiter is taken from this URL: https://app.chargingth
 And it is a filtered view of TIs that demostrate "intermediatory" skill level. In respect to commonly used phrasing in economics when looking to understand if there is an even distrubution of skills to sustain an economy.
 
 ![Workfroce Recruiter screenshot intermediate skill level](../../images/screenshot-4.png =200x150)
-

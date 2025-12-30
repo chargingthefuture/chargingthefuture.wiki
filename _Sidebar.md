@@ -64,4 +64,4 @@ Get safe rides to avoid public harassment and surveillance
 
 ### Workforce Recruiter
 Review the collective skillsets of the TI Skills Economy and find or expand your career amongst TIs
-* [Inferring Occupations](http://docs.hhvm.com/hhvm/configuration/INI-settings)
+* [Inferring Occupations](https://github.com/chargingthefuture/mono/wiki/inferring-occupations-from-skills)

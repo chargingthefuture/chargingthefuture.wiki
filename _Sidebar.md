@@ -1,6 +1,6 @@
 ### Introduction
 * [Getting Started](https://github.com/chargingthefuture/mono/wiki/Getting-Started)
-* [Insights]()
+* [Insights](insights/insights.md)
 * [Weekly State of the TI Skills Economy](https://github.com/chargingthefuture/mono/wiki/weekly-state-of-the-ti-skills-economy-town-halls)
 
 ***

@@ -1,4 +1,4 @@
-Official channels:
+Official Channels:
 
 * Website: https://chargingthefuture.com
 * App: https://app.chargingthefuture.com

@@ -10,5 +10,5 @@ Excerpt: Gangstalkers protect each other. Investigators are as protected as a po
 
 > Gangstalkers protect each other. Investigators are as protected as a police officer gstalker, a cashier gstalker, etc. Profession is not relevant. Rather, the level of access to information they can illegally get or leve&hellip;
 
-<p>Gangstalkers protect each other. Investigators are as protected as a police officer gstalker, a cashier gstalker, etc. Profession is not relevant. Rather, the level of access to information they can illegally get or leverage over the TI in their position is more valuable.</p>\n<p><a href="https://qr.ae/pCnNxt" class="onebox" target="_blank" rel="noopener">https://qr.ae/pCnNxt</a></p>
+<p>Gangstalkers protect each other. Investigators are as protected as a police officer gstalker, a cashier gstalker, etc. Profession is not relevant. Rather, the level of access to information they can illegally get or leverage over the TI in their position is more valuable.</p> <p><a href="https://qr.ae/pCnNxt" class="onebox" target="_blank" rel="noopener">https://qr.ae/pCnNxt</a></p>
 

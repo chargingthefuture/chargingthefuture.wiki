@@ -2,6 +2,7 @@
 * [Getting Started](https://github.com/chargingthefuture/mono/wiki/Getting-Started)
 * [Insights](https://github.com/chargingthefuture/mono/wiki/insights)
 * [Weekly State of the TI Skills Economy](https://github.com/chargingthefuture/mono/wiki/Weekly-State-of-the-TI-Skills-Economy)
+* [Look ma, I fixed it!]()
 
 ***
 
@@ -13,7 +14,7 @@ Connect with others experiencing similar situations in real-time chats via Signa
 
 ### Chyme
 Social audio conversations away from perps
-* [Town Hall 24 hour room]()
+* [Town Hall 24 hour room](https://github.com/chargingthefuture/mono/wiki/Chyme:-TI-social-audio-app)
 * []()
 
 ### CompareNotes:

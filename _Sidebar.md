@@ -3,7 +3,8 @@
 * [Insights](https://github.com/chargingthefuture/mono/wiki/insights)
 * [Weekly State of the TI Skills Economy](https://github.com/chargingthefuture/mono/wiki/Weekly-State-of-the-TI-Skills-Economy)
 * [Look ma, I fixed it!](https://github.com/chargingthefuture/mono/wiki/Look-ma,-I-fixed-it!)
-* [Terms](https://github.com/chargingthefuture/mono/wiki/Terms)
+* [Vocab](https://github.com/chargingthefuture/mono/wiki/Vocab)
+* [12 Services](https://github.com/chargingthefuture/mono/wiki/The-12-Services-of-the-TI-Skills-Economy)
 
 ***
 

@@ -1,4 +1,16 @@
-An invite-only platform designed specifically for human trafficking survivors, offering essential services and support with dignity, privacy, and respect.
+# Charging The Future | Live, Work & Prevail
+
+An invite-only platform designed for human trafficking survivors, offering essential services and support with dignity, privacy, and respect.
+
+## Mission
+Charging the Future empowers people to Live, Work, and Prevail with clarity, critical thinking, and authenticity. As pioneers of the world's first psyop-free TI economy, we provide products and services that create a safe, resilient community.
+
+## Commitment
+We support one another through life's challenges and make choices aligned with our core values so everyone can live without fear.
+
+## Purpose
+We exist to prevent human trafficking and its harms by building a sustainable, ethical marketplace that restores agency, heals survivors, and enables all people to thrive.
+
 
 ## Meta Description (150-160 characters)
 Secure, invite-only platform for human trafficking survivors. Access 12+ essential services including housing, transportation, job search, and community support in one unified app.

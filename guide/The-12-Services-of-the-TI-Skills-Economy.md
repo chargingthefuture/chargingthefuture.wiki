@@ -1,6 +1,6 @@
 # The 12 mini-apps (services) of the TI Skills Economy
 
-An interactive way to learn how each app assists you: https://www.chargingthefuture.com/look-ma-i-fixed-it
+An interactive way to learn how each app assists survivors: https://www.chargingthefuture.com/look-ma-i-fixed-it
 
 * 🏠 LightHouse: Find safe accommodations and escape dangerous living situations
 https://app.chargingthefuture.com/apps/lighthouse

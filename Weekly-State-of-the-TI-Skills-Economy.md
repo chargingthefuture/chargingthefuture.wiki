@@ -1,35 +1,24 @@
 Welcome to the Weekly State of the TI Skills Economy!
 
-
 ## Week 12: January 3, 2026
 
 ### 🚀 Highlights
 - Connect with me live on Signal or Chyme (Our very own Android app dedicated to social audio).
     - Link to Download Chyme and sign in: https://app.chargingthefuture.com/apps/chyme.
-    - This is the landing page to today's live social audio room: https://app.chargingthefuture.com/apps/chyme/room/43d5333a-1c86-462a-b600-7fbb3ccca285. I will leave the room open - join anytime.
-- Focus this week: finding more TIs to be included in the Directory: https://app.chargingthefuture.com/apps/directory/public.
+    - This is the landing page to the live social audio room on Chyme: https://app.chargingthefuture.com/apps/chyme/room/43d5333a-1c86-462a-b600-7fbb3ccca285. I will leave the room open 24/7.
 
 ### 📝 Updates
 #### Added
-- Add more profiles to the Directory (now 36 TI profiles).
-- Encouraged use of Workforce Recruiter to locate skill gaps and trading opportunities.
-
-#### Changed
-- Chyme, our very own TI social audio app is available to test. If you have an Android device please download and test it out!
-<img src="images/screenshot-3.png" alt="Chyme Android app screenshot" width="300">
-
-
-#### Fixed
-- Corrected most weekly app metric calculations; remaining fixes pending for calculating new users but for the most part the stats are correct
+- Add more profiles to the Directory (now 54 TI profiles).
 
 ### 🔍 Upcoming Focus
 - Continue recruiting TI profiles to grow the workforce.
 - Run Town Hall sessions on Signal and Chyme.
 
 ### 📊 App Stats
-- Notice there is a difference in Total Users, Verified Users, and Approved Users. The most important is the Approved Users. The Total Users is nice to look at, but not everyone who signs up is a TI. Approved Users are individuals who passed the basic litmus test of being a TI and have access to all features of the app.
+- Notice there is a difference in Total Users, Verified Users, and Approved Users. The most important is the Approved Users. The Total Users is a nice metric to look at, but not everyone who signs up is a TI. Approved Users are individuals who passed the basic litmus test of being a TI and have access to all features of the app.
 
-Verified status is the next level, more informaiton here: https://github.com/chargingthefuture/mono/wiki/verified-profiles.
+Verified status is the next level is user status, more information here: https://github.com/chargingthefuture/mono/wiki/verified-profiles.
 
 <img width="767" alt="screencapture-app-chargingthefuture-admin-weekly-performance-2026-01-03-13_17_03" src="https://github.com/user-attachments/assets/983a59a9-2e2a-4571-b6fe-1974e61cf4fb" />
 

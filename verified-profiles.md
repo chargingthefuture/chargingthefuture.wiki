@@ -1,5 +1,3 @@
-# Verified Directory Profiles
-
 <!--
 Title: Verified Directory Profiles
 Slug: verified-directory-profiles

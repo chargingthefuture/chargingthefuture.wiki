@@ -54,7 +54,7 @@ Track mail tampering, loss, and delays with detailed incident reports
 
 ### SocketRelay
 Get items through our community when stores are problematic
-* [Classified Ads for TIs]()
+* [Classified Ads for TIs](https://github.com/chargingthefuture/mono/wiki/classifed-ads-for-tis)
 * []()
 ***
 

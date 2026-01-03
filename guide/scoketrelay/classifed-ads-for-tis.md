@@ -43,7 +43,13 @@ Then one day, via a Signal chat group with just TIs. I mentioned the Speceterati
 
 > SocketRelay is an attempt to recreate that magic. Make a post in 140 characters, and other individuals can simply fulfill the request. You can choose to make your request public or only visible to individuals approved into the TI Skills Economy.
 
-## Conclusion
+<img width="600" alt="SocketRelay Screenshot" src="" />
+
 Craigslist’s decline wasn’t sudden, but a long, predictable evolution: an early open-market utility gave way to a fragmented ecosystem of specialized, trust-focused, mobile-first platforms. The tradeoff for users is greater safety, convenience, and vertical optimization. At the cost of fees, reduced anonymity, and a loss of the simple, all-in-one classifieds feel that Craigslist once provided.
 
 Perhaps SocketRelay can revive the simplicity and open market that Craigslist once had, specifically for TIs.
+
+---
+
+Post on Quora
+https://tiskillsnetwork.quora.com/The-Classifieds-Era-Ended-and-What-Replaced-It-and-What-TIs-Can-Use-Now-Craigslist-changed-local-commerce-forever-one

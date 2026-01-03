@@ -16,7 +16,7 @@
 - Run Town Hall sessions on Signal and Chyme.
 
 ### 📊 App Stats
-- Notice there is a difference in Total Users, Verified Users, and Approved Users. The most important is the Approved Users. The Total Users is a nice metric to look at, but not everyone who signs up is a TI. Approved Users are individuals who passed the basic litmus test of being a TI and have access to all features of the app. Verified status is the next level is user status, more information here: https://github.com/chargingthefuture/mono/wiki/verified-profiles.
+Notice there is a difference in Total Users, Verified Users, and Approved Users. The most important is the Approved Users. The Total Users is a nice metric to look at, but not everyone who signs up is a TI. Approved Users are individuals who passed the basic litmus test of being a TI and have access to all features of the app. Verified status is the next level in user status, more information here: https://github.com/chargingthefuture/mono/wiki/verified-profiles.
 
 <img width="767" alt="screencapture-app-chargingthefuture-admin-weekly-performance-2026-01-03-13_17_03" src="https://github.com/user-attachments/assets/983a59a9-2e2a-4571-b6fe-1974e61cf4fb" />
 

@@ -1,4 +1,4 @@
-Welcome to the Weekly State of the TI Skills Economy!
+# Welcome to the Weekly State of the TI Skills Economy!
 
 ## Week 12: January 3, 2026
 

@@ -35,7 +35,7 @@ The consequences for the lack of classified ads for the general population menti
 
 > In some communities organized criminals (the evolutionary offspring of gangs) have significant influence on social and economic matters. However, they know (or learn) their limitations and operate within them to avoid crackdowns by the state or federal level authorities. That’s more exploitation and symbiosis than actual “ruling.”
 
-The name I use for this evolutionary group is Specterati. With their presence in both public and private sector roles. TIs need a place to interact with individuals and organizations without interference.
+The name I use for this evolutionary group is Specterati, noting they work directly with gangs. With their presence in both public and private sector roles. TIs need a place to interact with individuals and organizations without interference.
 
 The TI Skills Economy is this ecosystem, and within it is SocketRelay. Version three of the TI Craigslist. Originally, I attempted to do this via Quora. Because it is the only place online with the most real TIs. But Quora deleted my account. Next, I tried Discourse, but few signed up and used it.
 
@@ -43,7 +43,7 @@ Then one day, via a Signal chat group with just TIs. I mentioned the Speceterati
 
 > SocketRelay is an attempt to recreate that magic. Make a post in 140 characters, and other individuals can simply fulfill the request. You can choose to make your request public or only visible to individuals approved into the TI Skills Economy.
 
-<img width="600" alt="SocketRelay Screenshot" src="" />
+<img width="767" alt="SocketRelay screenshot" src="https://github.com/user-attachments/assets/215fe2c0-26b0-43bc-b245-09e71590ff29" />
 
 Craigslist’s decline wasn’t sudden, but a long, predictable evolution: an early open-market utility gave way to a fragmented ecosystem of specialized, trust-focused, mobile-first platforms. The tradeoff for users is greater safety, convenience, and vertical optimization. At the cost of fees, reduced anonymity, and a loss of the simple, all-in-one classifieds feel that Craigslist once provided.
 

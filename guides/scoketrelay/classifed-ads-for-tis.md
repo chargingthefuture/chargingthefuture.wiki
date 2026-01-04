@@ -9,7 +9,7 @@ Craigslist changed local commerce forever: one simple, free classifieds site tha
 
 ## Which platforms replaced Craigslist’s main sections
 - Buying & selling: Facebook Marketplace, OfferUp, Mercari, eBay, and Poshmark. These add profiles, ratings, social context, and app-first UX—reducing friction and perceived risk.
-- Housing: Zillow, Apartments.com, HotPads, and Zumper for professional listings; Airbnb for short-term stays (but not a Craigslist-style long-term housing marketplace). These platforms prioritize verified listings, mapping, photos, filters, and rental workflows.
+- Housing: Zillow, Apartments.com, HotPads, and Zumper for professional listings; Airbnb. These platforms prioritize verified listings, mapping, photos, filters, and rental workflows.
 - Jobs & gigs: Indeed, LinkedIn, and specialized job boards for salaried/white-collar roles; Upwork and Fiverr for remote freelance; dedicated local job apps and staffing marketplaces for hourly work.
 - Local services/labor: TaskRabbit initially popularized on-demand errands and odd jobs, but the marketplace evolved—more heavy-labor or contractor-style work has shifted to platforms like Thumbtack, Handy, local staffing apps, and niche labor marketplaces that handle vetting, insurance, and payments.
 - Community & neighborly exchanges: Nextdoor and neighborhood Facebook groups added local context and verification, serving hyperlocal needs better than anonymous classifieds.
@@ -41,13 +41,13 @@ The TI Skills Economy is this ecosystem, and within it is SocketRelay. Version t
 
 Then one day, via a Signal chat group with just TIs. I mentioned the Speceterati had stolen all my clothes, and with winter coming, I had no coat. And another TI, within one week, mailed me, at their expense, a winter coat. It was the magic of it all. A "stranger from the Internet" with no hidden agenda, fulfilling a request. This inspired SocketRelay: https://app.chargingthefuture.com/apps/socketrelay/public.
 
-> SocketRelay is an attempt to recreate that magic. Make a post in 140 characters, and other individuals can simply fulfill the request. You can choose to make your request public or only visible to individuals approved into the TI Skills Economy.
+> SocketRelay is an attempt to recreate that magic. Make a post in 140 characters, and other individuals can fulfill the request. You can choose to make your request public or only visible to individuals approved into the TI Skills Economy.
 
 <img width="767" alt="SocketRelay screenshot" src="https://github.com/user-attachments/assets/215fe2c0-26b0-43bc-b245-09e71590ff29" />
 
 Craigslist’s decline wasn’t sudden, but a long, predictable evolution: an early open-market utility gave way to a fragmented ecosystem of specialized, trust-focused, mobile-first platforms. The tradeoff for users is greater safety, convenience, and vertical optimization. At the cost of fees, reduced anonymity, and a loss of the simple, all-in-one classifieds feel that Craigslist once provided.
 
-Perhaps SocketRelay can revive the simplicity and open market that Craigslist once had, specifically for TIs.
+Perhaps SocketRelay can revive the simplicity, serendipity and open market that Craigslist once had for TIs.
 
 ---
 

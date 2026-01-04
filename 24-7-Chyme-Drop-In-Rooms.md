@@ -1,8 +1,8 @@
 I have opened the rooms below in Chyme, and they will stay open 24/7. Download the Chyme Android app: https://app.chargingthefuture.com/apps/chyme. Once logged in, you can search for room titles or scroll until you see the room you want to join.
 
-> If you prefer for me to be in attendance when you are, use this scheduler to pick a mutual time: https://app.chargingthefuture.com/apps/workforce-recruiter/meetup-events.
+> If you prefer for me (Farah) to be in attendance when you are, use this scheduler to pick a mutual time: https://app.chargingthefuture.com/apps/workforce-recruiter/meetup-events.
 
-Rooms are based on all the sectors of the TI Skills Economy. In the screenshot below, I show each sector and the estimated number of individuals we would theoretically need to have a thriving economy amongst 5 million people.
+Rooms are based on all the sectors of the TI Skills Economy. In the screenshot below, I show each sector and the estimated number of individuals required to achieve a thriving economy among 5 million people.
 
 Note, population size is 5 million TIs to serve, understanding that only 50%, 2.5 million, are working. It is unrealistic to think that the TI Skills Economy will capture all 2.5 million TIs willing to work with other TIs. But these benchmarks help us measure our success as well as fill in any workforce gaps.
 
@@ -76,3 +76,6 @@ https://app.chargingthefuture.com/apps/chyme/room/fa5c08ef-7e4d-4307-a767-f7e7b0
 https://app.chargingthefuture.com/apps/chyme/room/39f5a6a1-474b-4069-8105-4a2c9ae7fd8c
 
 <img width="767" height="1554" alt="screencapture-app-chargingthefuture-admin-skills-2026-01-04-10_41_33" src="https://github.com/user-attachments/assets/a415dfe8-7998-420e-a507-c929b0a18b92" />
+
+---
+Post on Quora

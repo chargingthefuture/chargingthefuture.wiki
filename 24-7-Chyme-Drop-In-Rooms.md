@@ -12,6 +12,7 @@ The purpose of these meetings on job sectors is to strategize and provide input 
 
 ## 🏛️ Town Hall
 The catch-all room for all things TI Skills Economy
+
 https://app.chargingthefuture.com/apps/chyme/room/43d5333a-1c86-462a-b600-7fbb3ccca285
 
 ## 🍲 Food & Agriculture

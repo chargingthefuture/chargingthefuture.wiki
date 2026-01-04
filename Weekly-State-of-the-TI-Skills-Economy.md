@@ -3,13 +3,13 @@
 ## Week 12: January 3, 2026
 
 ### 🚀 Highlights
-- Connect with me live on Signal or Chyme (Our very own Android app dedicated to social audio).
+- Connect with me live on Signal or Chyme (our very own Android app dedicated to social audio).
     - Link to Download Chyme and sign in: https://app.chargingthefuture.com/apps/chyme.
     - This is the landing page to the live social audio room on Chyme: https://app.chargingthefuture.com/apps/chyme/room/43d5333a-1c86-462a-b600-7fbb3ccca285. I will leave the room open 24/7.
 
 ### 📝 Updates
 #### Added
-- Add more profiles to the Directory (now 54 TI profiles).
+- Added more profiles to the Directory (now 54 TI profiles).
 
 ### 🔍 Upcoming Focus
 - Continue recruiting TI profiles to grow the workforce.
@@ -32,7 +32,7 @@ Notice there is a difference in Total Users, Verified Users, and Approved Users.
 
 ### 📝 Updates
 #### Added
-- Add more profiles to the Directory (now 36 TI profiles).
+- Added more profiles to the Directory (now 36 TI profiles).
 - Encouraged use of Workforce Recruiter to locate skill gaps and trading opportunities.
 
 #### Changed

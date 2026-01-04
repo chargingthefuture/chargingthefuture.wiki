@@ -1,5 +1,7 @@
 I have opened the rooms below in Chyme, and they will stay open 24/7. Download the Chyme Android app: https://app.chargingthefuture.com/apps/chyme. Once logged in, you can search for room titles or scroll until you see the room you want to join.
 
+What is Chyme?: https://github.com/chargingthefuture/mono/wiki/Chyme:-TI-social-audio-app
+
 > If you prefer for me (Farah) to be in attendance when you are, use this scheduler to pick a mutual time: https://app.chargingthefuture.com/apps/workforce-recruiter/meetup-events.
 
 Rooms are based on all the sectors of the TI Skills Economy. In the screenshot below, I show each sector and the estimated number of individuals required to achieve a thriving economy among 5 million people.
@@ -79,3 +81,4 @@ https://app.chargingthefuture.com/apps/chyme/room/39f5a6a1-474b-4069-8105-4a2c9a
 
 ---
 Post on Quora
+https://tiskillsnetwork.quora.com/I-have-opened-the-rooms-below-in-Chyme-and-they-will-stay-open-24-7-Download-the-Chyme-Android-app-worlds-first-psyo

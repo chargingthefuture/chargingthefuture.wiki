@@ -1,4 +1,4 @@
-# December 27th TI Skills Economy Town Hall Room
+# TI Skills Economy Town Hall Room
 
 All members of the TI Skills Economy have access to Chyme, the dedicated Android app for social audio with other TIs. And you can host your own rooms!
 

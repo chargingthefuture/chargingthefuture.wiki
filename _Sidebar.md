@@ -7,6 +7,10 @@
 * [The 12 Services of the TI Skills Economy](https://github.com/chargingthefuture/mono/wiki/The-12-Services-of-the-TI-Skills-Economy)
 
 ***
+### Insights
+* [Crisis Hotline](https://github.com/chargingthefuture/mono/wiki/Peer%E2%80%90to%E2%80%90Peer-Crisis-Hotline)
+
+***
 
 ### Chat Groups
 Connect with others experiencing similar situations in real-time chats via Signal
@@ -42,12 +46,6 @@ Find safe accommodations and escape dangerous living situations
 
 ### MechanicMatch
 Connect with trusted mechanics when your car breaks down or is tampered with
-* []()
-
-***
-
-### LostMail:
-Track mail tampering, loss, and delays with detailed incident reports
 * []()
 
 ***

@@ -23,9 +23,12 @@ Social audio conversations away from perps
 * [Town Hall 24-hour room](https://github.com/chargingthefuture/mono/wiki/Chyme:-TI-social-audio-app)
 * [List of all 24/7 Chyme Rooms - Sector Themed](https://github.com/chargingthefuture/mono/wiki/24-7-Chyme-Drop-In-Rooms)
 
+***
+
 ### CompareNotes:
 Document patterns, incidents, and share evidence with the community
 * []()
+
 ***
 
 ### Directory

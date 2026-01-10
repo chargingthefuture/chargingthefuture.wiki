@@ -1,6 +1,26 @@
 # Welcome to the Weekly State of the TI Skills Economy!
 
-## Week 12: January 3, 2026
+## Week 13: Ending January 9, 2026
+
+### 🚀 Reminders
+- Connect with me live on Signal or Chyme (our very own Android app dedicated to social audio).
+    - Link to Download Chyme and sign in: https://app.chargingthefuture.com/apps/chyme.
+    - This is the landing page to the live social audio room on Chyme: https://app.chargingthefuture.com/apps/chyme/room/43d5333a-1c86-462a-b600-7fbb3ccca285. I will leave the room open 24/7.
+
+### 📝 Updates
+#### Added
+- Added more profiles to the Directory (now 59 TI profiles).
+
+### 🔍 Upcoming Focus
+- Continue recruiting TI Directory profiles to grow the workforce.
+- Run Town Hall sessions on Signal and Chyme.
+
+### 📊 App Stats
+The TI Skills Economy app had another exceptional week, with everything in the green. Thank you for joining!
+
+<img width="860" height="3049" alt="screencapture-app-chargingthefuture-admin-weekly-performance-2026-01-10-11_10_46" src="https://github.com/user-attachments/assets/2c0ac7a1-7e4e-46ef-87d9-a1b8a24a5589" />
+
+## Week 12: Ending January 2, 2026
 
 ### 🚀 Highlights
 - Connect with me live on Signal or Chyme (our very own Android app dedicated to social audio).

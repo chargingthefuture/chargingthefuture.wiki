@@ -4,6 +4,7 @@
 * [Look ma, I fixed it!](https://github.com/chargingthefuture/mono/wiki/Look-ma,-I-fixed-it!)
 * [Vocab](https://github.com/chargingthefuture/mono/wiki/Vocab)
 * [The 12 Services of the TI Skills Economy](https://github.com/chargingthefuture/mono/wiki/The-12-Services-of-the-TI-Skills-Economy)
+* [How you can help](https://github.com/chargingthefuture/mono/wiki/How-you-can-help)
 
 ***
 ### Insights

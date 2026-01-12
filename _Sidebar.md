@@ -5,6 +5,7 @@
 * [Vocab](https://github.com/chargingthefuture/mono/wiki/Vocab)
 * [The 12 Services of the TI Skills Economy](https://github.com/chargingthefuture/mono/wiki/The-12-Services-of-the-TI-Skills-Economy)
 * [How you can help](https://github.com/chargingthefuture/mono/wiki/How-you-can-help)
+* [What is a verified profile in the TI Skills Economy?](https://github.com/chargingthefuture/mono/wiki/verified-profiles)
 
 ***
 ### Insights

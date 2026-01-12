@@ -1,0 +1,29 @@
+For the past year, I've been juggling a job while dealing with harassment from the Speceterati, which led to my termination without cause last month. This has made it challenging for me to cover the full hosting costs for the TI Skills Economy app, which is a crucial tool for our community.
+
+Currently, we have 36 people signed up, with 21 appearing to be genuine Targeted Individuals (the 15 people won't gain access until they provide their Quora profile).
+
+<img width="826" height="249" alt="image" src="https://github.com/user-attachments/assets/04fed4bc-bcc3-43a9-af16-3b03671a2cdb" />
+
+And of the 21 total sign-ups, 21 are logging in every day.
+
+<img width="826" height="455" alt="image" src="https://github.com/user-attachments/assets/0ca51e38-dea2-49b6-8f19-daa0f764176b" />
+
+This means the TI Skills Economy is something that is wanted.
+
+This app has the potential to foster self-sufficiency and employment within our community. However, hosting services are not free, and I've been covering these costs on my own.
+
+I believe that if we all contribute in some way, we can make this app sustainable and beneficial for everyone. Some of us may be able to contribute financially, while others might offer their support through upvoting and commenting on Quora posts. I am personally donating plasma to generate additional funds, but I can't do this alone.
+
+If you're able to contribute financially, please consider doing so. If not, please upvote and comment on Quora posts. For those who genuinely cannot afford to contribute, please continue to use the app, and I will cover your costs by donating plasma.
+
+Remember, our collective effort can make a significant difference in our community. Let's work together to make the TI Skills Economy app a valuable resource for all Targeted Individuals.
+
+---
+
+This community is exclusively for survivors of human trafficking. If you're not a survivor but want to help maintain and support this platform, you can make a donation using the addresses below.
+
+Bitcoin
+bc1qqurdsmdwfg9uekvvwf29r3r7ufu3l2tenncdtd
+
+Monero
+49V9nUSEjTPbqGzAEtvepMSHz5FvknBR3gYQFe8mhme5AF2VHoEoVBdcViZM1kFzMWUcpsS8w5oJeLd57pQRPUdjNhpawYr

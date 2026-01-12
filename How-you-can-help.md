@@ -12,7 +12,7 @@ And of the 21 total sign-ups, 21 are logging in every day.
 
 <img width="826" height="455" alt="image" src="https://github.com/user-attachments/assets/0ca51e38-dea2-49b6-8f19-daa0f764176b" />
 
-_As of January 9, 2026, the last calculation of weekly stats. Weekly stats are by week. [Updates found here](https://github.com/chargingthefuture/mono/wiki/Weekly-State-of-the-TI-Skills-Economy)._
+_As of January 9, 2026, the last calculation of weekly stats. [Weekly stats are calculated every Saturday and found here](https://github.com/chargingthefuture/mono/wiki/Weekly-State-of-the-TI-Skills-Economy)._
 
 This means the TI Skills Economy is something that is wanted.
 

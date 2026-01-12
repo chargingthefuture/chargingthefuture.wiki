@@ -1,6 +1,6 @@
 # Inferring occupations from skills
 
-One of the features of Workforce Recruiter is that a member can list their skills, and the built-in algorithm will infer what occupations match those skills.
+One of the features of Workforce Recruiter is that a survivor can list their skills, and the built-in algorithm will infer what occupations match those skills.
 
 This is because there are Targeted Individuals who may have had their careers stunted because of the Speceterati and are therefore unsure where they could potentially excel. At the same time, there are individuals who have skills that can be used across multiple sectors in an economy. And without organized harassment would not have known this. And have an opportunity to choose a new career path.
 

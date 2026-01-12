@@ -4,6 +4,8 @@ Currently, we have 36 people signed up, with 21 appearing to be genuine Targeted
 
 <img width="826" height="249" alt="image" src="https://github.com/user-attachments/assets/04fed4bc-bcc3-43a9-af16-3b03671a2cdb" />
 
+_[What a verified user means](https://github.com/chargingthefuture/mono/wiki/verified-profiles)_
+
 And of the 21 total sign-ups, 21 are logging in every day.
 
 <img width="826" height="455" alt="image" src="https://github.com/user-attachments/assets/0ca51e38-dea2-49b6-8f19-daa0f764176b" />

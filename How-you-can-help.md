@@ -3,9 +3,9 @@ For the past year, I've been juggling a job while dealing with harassment from t
 Currently, we have 36 people signed up, with 21 appearing to be genuine Targeted Individuals (the 15 people won't gain access until they provide their Quora profile).
 
 <img width="826" height="249" alt="image" src="https://github.com/user-attachments/assets/04fed4bc-bcc3-43a9-af16-3b03671a2cdb" />
-</br>
+***
 _*As of January 12, 2026_
-</br>
+
 _[What a verified user means](https://github.com/chargingthefuture/mono/wiki/verified-profiles)_
 
 And of the 21 total sign-ups, 21 are logging in every day.

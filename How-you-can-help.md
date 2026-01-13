@@ -26,7 +26,7 @@ Remember, our collective effort can make a significant difference in our communi
 
 The [subscription for the TI Skills Economy](https://app.chargingthefuture.com/payments) is $1/month or $12/year, with several payment options available: https://app.chargingthefuture.com/payments.
 
-<img width="858" height="1255" alt="screencapture-app-chargingthefuture-payments-2026-01-12-10_35_48" src="https://github.com/user-attachments/assets/ae000858-1d41-4fd8-bbe0-47148567c247" />
+<img width="858" alt="screencapture-app-chargingthefuture-payments-2026-01-12-10_35_48" src="https://github.com/user-attachments/assets/ae000858-1d41-4fd8-bbe0-47148567c247" />
 
 ---
 

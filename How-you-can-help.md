@@ -8,7 +8,7 @@ _As of January 12, 2026_
 
 _[What a verified user means](https://github.com/chargingthefuture/mono/wiki/verified-profiles)_
 
-And of the 21 total sign-ups, 21 are logging in every day.
+And of the 21 with access, 21 are logging in every day.
 
 <img width="826" alt="image" src="https://github.com/user-attachments/assets/0ca51e38-dea2-49b6-8f19-daa0f764176b" />
 

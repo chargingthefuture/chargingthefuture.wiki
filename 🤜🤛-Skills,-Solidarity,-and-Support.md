@@ -1,6 +1,6 @@
 # 🤜🤛  Skills, Solidarity, and Support
 
-Very few TIs get it, in my opinion of course, here are my shoutouts* to those giving amazing advice on Quora. You are appreciated!
+Very few TIs get it, in my opinion of course, here are my shoutouts to those giving amazing advice on Quora. You are appreciated!
 
 _I will continuously update this post. Names in no particular order. _
 

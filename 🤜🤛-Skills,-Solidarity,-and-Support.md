@@ -5,7 +5,7 @@ Very few TIs get it, in my opinion of course, here are my shoutouts* to those gi
 
 [Pam Dawson](https://www.quora.com/profile/Pam-Dawson-32)
 
-[T-Tipton](https://www.quora.com/profile/T-Tipton) / [TSE](https://app.chargingthefuture.com/apps/directory/public/d9f9e78a-48fc-4076-b83b-f8f9c5220c00)
+[T-Tipton](https://www.quora.com/profile/T-Tipton) / [TSE Profile](https://app.chargingthefuture.com/apps/directory/public/d9f9e78a-48fc-4076-b83b-f8f9c5220c00)
 
 Post on Quora
 https://tiskillsnetwork.quora.com/skills-solidarity-and-mutual-support-Very-few-TIs-get-it-in-my-opinion-of-course-here-are-my-shoutouts-to-thos

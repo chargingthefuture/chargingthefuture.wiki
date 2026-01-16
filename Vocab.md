@@ -7,40 +7,40 @@ Excerpt: Caught Red-Faced \nA play on “caught red-handed,” emphasizing both 
 -->
 
 Caught Red-Faced
-A play on “caught red-handed,” emphasizing both guilt and embarrassment when a member of the Specterati panics when caught committing a crime.
+* A play on “caught red-handed,” emphasizing both guilt and embarrassment when a member of the Specterati panics when caught committing a crime.
 
 DEW
-Direct energy weapon \nSpecterati - replacement of the&hellip;
+* Direct energy weapon
 
 Specterati
-Replacement of the colloquial name for group vigilantism, which is “gang stalking” and “gang stalker.”
+* Replacement of the colloquial name for group vigilantism, which is “gang stalking” and “gang stalker.”
 
 Specter
-A ghostly apparition symbolizing the unseen and insidious nature of the Speceterati's stalking and harassment.
+* A ghostly apparition symbolizing the unseen and insidious nature of the Speceterati's stalking and harassment.
 
 -ati
-A suffix often used in words to denote a group or collective, suggesting a network of these individuals working together.
+* A suffix often used in words to denote a group or collective, suggesting a network of these individuals working together.
 
 Specterwave
-Pervasive influence that spreads fear and control.
+* Pervasive influence that spreads fear and control.
 
 Specterforce
-a "powerful", unseen entity that enforces compliance.
+* a "powerful", unseen entity that enforces compliance.
 
 Spectervox
-Combines “specter” with “vox” (voice), hinting at silencing dissenting voices.
+*Combines “specter” with “vox” (voice), the silencing dissenting voices.
 
 Specterbane
-Indicates a destructive force that seeks to eliminate individuality and freedom.
+* a destructive force that seeks to eliminate individuality and freedom.
 
 Specterrealm
-Conveys a domain ruled by fear and intimidation
+* a domain ruled by fear and intimidation
 
 Specterrise
-Suggests a rise in sinister activity and dominance in society.
+* a rise in sinister activity and dominance in society.
 
 TI
-Targeted Individual
+*Targeted Individual
 
 TSE
-TI Skills Economy
+*TI Skills Economy

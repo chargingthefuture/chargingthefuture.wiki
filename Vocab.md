@@ -28,7 +28,7 @@ Specterforce
 * a "powerful", unseen entity that enforces compliance.
 
 Spectervox
-*Combines “specter” with “vox” (voice), the silencing dissenting voices.
+* Combines “specter” with “vox” (voice), the silencing dissenting voices.
 
 Specterbane
 * a destructive force that seeks to eliminate individuality and freedom.

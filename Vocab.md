@@ -34,7 +34,7 @@ Specterbane
 Indicates a destructive force that seeks to eliminate individuality and freedom.
 
 Specterrealm
-Conveys a domain ruled by fear and intimidation, highlighting their oppressive influence.
+Conveys a domain ruled by fear and intimidation
 
 Specterrise
 Suggests a rise in sinister activity and dominance in society.
@@ -43,4 +43,4 @@ TI
 Targeted Individual
 
 TSE
-TI Skills Network
+TI Skills Economy

@@ -10,9 +10,5 @@ _I will continuously update this post. Names in no particular order. _
 
 —
 
-[How to live free](https://github.com/chargingthefuture/mono/wiki/Time-to-live-free)
-
-—
-
 This Post on Quora
 https://tiskillsnetwork.quora.com/skills-solidarity-and-mutual-support-Very-few-TIs-get-it-in-my-opinion-of-course-here-are-my-shoutouts-to-thos

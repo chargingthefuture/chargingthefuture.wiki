@@ -40,7 +40,7 @@ Specterrise
 * a rise in sinister activity and dominance in society.
 
 TI
-*Targeted Individual
+* Targeted Individual
 
 TSE
-*TI Skills Economy
+* TI Skills Economy

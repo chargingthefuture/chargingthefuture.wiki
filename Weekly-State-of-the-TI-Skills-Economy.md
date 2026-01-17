@@ -71,7 +71,7 @@ Notice there is a difference in Total Users, Verified Users, and Approved Users.
 
 #### Changed
 - Chyme, our very own TI social audio app, is available to test. If you have an Android device, please download and test it out!
-<img src="images/screenshot-3.png" alt="Chyme Android app screenshot" width="860">
+<img src="images/screenshot-3.png" alt="Chyme Android app screenshot" width="250">
 
 
 #### Fixed
@@ -82,7 +82,7 @@ Notice there is a difference in Total Users, Verified Users, and Approved Users.
 - Run Town Hall sessions on Signal and Chyme.
 
 ### 📊 App Stats
-<img src="images/screenshot-1.png" alt="Weekly app performance for week December 20-26, 2025" width="600">
+<img src="images/screenshot-1.png" alt="Weekly app performance for week December 20-26, 2025" width="860">
 
 ### 📊 Workforce Recruiter Stats
 <img src="images/screenshot-2.png" alt="As of Dec 27, 2025" width="600">

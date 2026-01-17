@@ -61,7 +61,7 @@ Notice there is a difference in Total Users, Verified Users, and Approved Users.
 ### 🚀 Highlights
 - Connect with me live on Signal or Chyme (our very own Android app dedicated to social audio).
     - Link to Download Chyme and sign in: https://app.chargingthefuture.com/apps/chyme.
-    - This is the landing page to today's live social audio room: https://app.chargingthefuture.com/apps/chyme/room/43d5333a-1c86-462a-b600-7fbb3ccca285. I will leave the room open - join anytime.
+    - This is the landing page to today's live social audio room: https://app.chargingthefuture.com/apps/chyme/room/43d5333a-1c86-462a-b600-7fbb3ccca285. I will leave the room open; please feel free to join at any time.
 - Focus this week: finding more TIs to be included in the Directory: https://app.chargingthefuture.com/apps/directory/public.
 
 ### 📝 Updates
@@ -70,12 +70,12 @@ Notice there is a difference in Total Users, Verified Users, and Approved Users.
 - Encouraged use of Workforce Recruiter to locate skill gaps and trading opportunities.
 
 #### Changed
-- Chyme, our very own TI social audio app is available to test. If you have an Android device please download and test it out!
-<img src="images/screenshot-3.png" alt="Chyme Android app screenshot" width="300">
+- Chyme, our very own TI social audio app, is available to test. If you have an Android device, please download and test it out!
+<img src="images/screenshot-3.png" alt="Chyme Android app screenshot" width="860">
 
 
 #### Fixed
-- Corrected most weekly app metric calculations; remaining fixes pending for calculating new users but for the most part the stats are correct
+- Corrected most weekly app metric calculations; remaining fixes pending for calculating new users, but for the most part, the stats are correct
 
 ### 🔍 Upcoming Focus
 - Continue recruiting TI profiles to grow the workforce.

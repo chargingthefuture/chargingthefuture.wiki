@@ -18,7 +18,7 @@
 ### 📊 App Stats
 The TI Skills Economy app had another exceptional week, with everything in the green. Thank you for joining!
 
-<img width="860" height="3049" alt="screencapture-app-chargingthefuture-admin-weekly-performance-2026-01-10-11_10_46" src="https://github.com/user-attachments/assets/2c0ac7a1-7e4e-46ef-87d9-a1b8a24a5589" />
+<img width="860" alt="screencapture-app-chargingthefuture-admin-weekly-performance-2026-01-10-11_10_46" src="https://github.com/user-attachments/assets/2c0ac7a1-7e4e-46ef-87d9-a1b8a24a5589" />
 
 ## Week 12: Ending January 2, 2026
 

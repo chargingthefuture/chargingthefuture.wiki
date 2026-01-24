@@ -9,7 +9,7 @@
 
 ***
 ### Insights
-* [TSE Baseline Explained](https://github.com/chargingthefuture/mono/wiki/TSE-Baseline-(working-document)
+* [TSE Baseline Explained](https://github.com/chargingthefuture/mono/wiki/TSE-Baseline)
 * [How to live free](https://github.com/chargingthefuture/mono/wiki/Time-to-live-free)
 * [Clinical Trials](https://github.com/chargingthefuture/mono/wiki/TIs-in-need-of-work,-try-clinical-trials)
 * [Crisis Hotline](https://github.com/chargingthefuture/mono/wiki/Peer%E2%80%90to%E2%80%90Peer-Crisis-Hotline)

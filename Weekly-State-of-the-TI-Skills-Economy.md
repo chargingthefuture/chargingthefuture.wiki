@@ -7,6 +7,7 @@
 - Work with TIs to establish a gated TI-only community: all TIs welcome regardless of current income or housing circumstances
 
 ### 📊 App Stats
+This week was exceptional for week-over-week growth. We had a 200% increase in new sign-ups. Thank you! If you know of any TIs you would like to recommend to sign up, DM or reply to a post with their Quora profile URL, and I will invite them.
 <img width="778" alt="screencapture-app-chargingthefuture-admin-weekly-performance-2026-01-24-14_21_15" src="https://github.com/user-attachments/assets/0bc2952c-382a-4666-a09c-de6f3b45f04d" />
 
 ## Week 14: Ending January 16, 2026

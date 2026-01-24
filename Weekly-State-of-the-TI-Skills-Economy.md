@@ -4,7 +4,7 @@
 
 ### TLDR; If we continue at this weekly growth amount, we will reach 50,000 TIs globally within the next 12 months! Do you want to see this happen?
 
-1. Sign up for the app: [Psyop-Free Economy | Survivor Support Platform](http://chargingthefuture.com/) (http://chargingthefuture.com)
+1. Sign up for the app: [Psyop-Free Economy | Survivor Support Platform](http://chargingthefuture.com/)
 2. Upvote TSE Quora posts (only if it is authentic)
 3. Comment on TSE Quora posts (only if it is authentic)
 4. Send me the Quora profile URL of TIs you think would benefit from joining (DM me the URL or comment with the URL)

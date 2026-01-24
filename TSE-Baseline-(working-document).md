@@ -1,0 +1,12 @@
+This is a working document as I update the TSE app's baseline: [chargingthefuture.com](chargingthefuture.com). Use it to learn my logic for what is implemented in the app. As well as an opportunity to provide feedback. I am only one person; multiple perspectives will make this economy better.
+
+I am estimating 5 million TIs globally. The latest version of TSE uses Singapore as an example of where to start when it comes to facilitating an economy. I am now doing further research, and Finland might be a better option.
+
+Examples of useful country targets with ~5M population (open data availability)
+- Denmark (~5.9M) — excellent open stats (Statistics Denmark), strong circular policies.
+- Finland (~5.5M) — high-quality datasets and open data portals.
+- Norway (~5.4M) — rich public data (Statistics Norway).
+- Slovenia (~2.1M), Latvia (~1.9M), Estonia (~1.3M) — smaller but very open data ecosystems and strong digital infrastructure (good for pilot scaling).
+- Subnational regions: many cities/metro areas worldwide have populations of ~5M and publish detailed open data (transport, waste, land use).
+
+Of the countries above or subnational regions, I propose the baseline of Finland (national) and two high-quality city/regional datasets (Greater Helsinki and Tallinn metro areas) as the primary model. This combination more closely aligns to creating a baseline for a hybrid (virtual and in-person) circular economy of human trafficking victims: some gated communities of survivors globally. And some that interact in a dispersed manner throughout the globe.

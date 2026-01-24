@@ -2,6 +2,13 @@
 
 ## Week 15: Ending January 23, 2026
 
+TLDR; If we continue at this weekly growth amount, we will reach 50,000 TIs globally within the next 12 months! Do you want to see this happen?
+
+1. Sign up for the app: [Psyop-Free Economy | Survivor Support Platform](http://chargingthefuture.com/) (http://chargingthefuture.com)
+2. Upvote TSE Quora posts (only if it is authentic)
+3. Comment on TSE Quora posts (only if it is authentic)
+4. Send me the Quora profile URL of TIs you think would benefit from joining (DM me the URL or comment with the URL)
+
 ### 🔍 Upcoming Focus
 - The app is steadily growing in parallel there will be in-person meet-ups.
 - Work with TIs to establish a gated TI-only community: all TIs welcome regardless of current income or housing circumstances

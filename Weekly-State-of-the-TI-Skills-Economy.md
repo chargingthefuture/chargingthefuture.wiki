@@ -1,5 +1,14 @@
 # Welcome to the Weekly State of the TI Skills Economy!
 
+## Week 15: Ending January 23, 2026
+
+### 🔍 Upcoming Focus
+- The app is steadily growing in parallel there will be in-person meet-ups.
+- Work with TIs to establish a gated TI-only community: all TIs welcome regardless of current income or housing circumstances
+
+### 📊 App Stats
+<img width="778" alt="screencapture-app-chargingthefuture-admin-weekly-performance-2026-01-24-14_21_15" src="https://github.com/user-attachments/assets/0bc2952c-382a-4666-a09c-de6f3b45f04d" />
+
 ## Week 14: Ending January 16, 2026
 
 ### 🚀 Reminders

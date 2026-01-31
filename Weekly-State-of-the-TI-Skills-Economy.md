@@ -1,12 +1,40 @@
 # Welcome to the Weekly State of the TI Skills Economy!
 
+## Week 16: Ending January 30, 2026
+
+### Ways to have the TI Skills Economy grow:
+
+1. Sign up for the app: [Psyop-Free Economy | Survivor Support Platform](http://chargingthefuture.com/)
+2. Upvote TSE Quora posts
+3. Comment on TSE Quora posts
+4. Send me the Quora profile URL of TIs you think would benefit from joining (DM me the URL or comment with the URL)
+
+### 📊 Summary of the week and App Statsz## Week 15: Ending January 23, 2026
+
+### TLDR; If we continue at this weekly growth amount, we will reach 50,000 TIs globally within the next 12 months! Do you want to see this happen?
+
+1. Sign up for the app: [Psyop-Free Economy | Survivor Support Platform](http://chargingthefuture.com/)
+2. Upvote TSE Quora posts (only if they are authentic)
+3. Comment on TSE Quora posts (only if they are authentic)
+4. Send me the Quora profile URL of TIs you think would benefit from joining (DM me the URL or comment with the URL)
+
+### 🔍 Upcoming Focus
+- The app is steadily growing in parallel there will be in-person meet-ups.
+- Work with TIs to establish a gated TI-only community: all TIs welcome regardless of current income or housing circumstances
+
+### 📊 App Stats
+- We had fewer app sign-ups than last week. But sign-ups nonetheless, which means a growing community.
+- Two of our members contributed last week. And this means the TSE app gets to live another month!:) [Friendly reminder, if you can contribute to, please do. This is a 100% community backed initiative](https://github.com/chargingthefuture/mono/wiki/How-you-can-help).
+
+<img width="778" alt="screencapture-app-chargingthefuture-admin-weekly-performance-2026-01-31-12_52_16" src="https://github.com/user-attachments/assets/453e3851-0ddf-4ebf-b548-4ef820e67916" />
+
 ## Week 15: Ending January 23, 2026
 
 ### TLDR; If we continue at this weekly growth amount, we will reach 50,000 TIs globally within the next 12 months! Do you want to see this happen?
 
 1. Sign up for the app: [Psyop-Free Economy | Survivor Support Platform](http://chargingthefuture.com/)
-2. Upvote TSE Quora posts (only if it is authentic)
-3. Comment on TSE Quora posts (only if it is authentic)
+2. Upvote TSE Quora posts (only if they are authentic)
+3. Comment on TSE Quora posts (only if they are authentic)
 4. Send me the Quora profile URL of TIs you think would benefit from joining (DM me the URL or comment with the URL)
 
 ### 🔍 Upcoming Focus

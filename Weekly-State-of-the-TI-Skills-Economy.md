@@ -12,7 +12,7 @@
 ### 📊 Summary of the week and App Stats
 
 - We had fewer app sign-ups than last week. But sign-ups nonetheless are good.
-- We had two new contributors to the app. And for this sole reason, TSE can cover the app's hosting costs for the next 30 days! [We are a 100% community funded, if you can please contribute](https://github.com/chargingthefuture/mono/wiki/How-you-can-help).
+- We had two new contributors to the app. And for this sole reason, TSE can cover the app's hosting costs for the next 30 days! [We are 100% community funded. If you can, please contribute](https://github.com/chargingthefuture/mono/wiki/How-you-can-help).
 
 <img width="778" alt="screencapture-app-chargingthefuture-admin-weekly-performance-2026-01-31-12_52_16" src="https://github.com/user-attachments/assets/c8aa8963-2652-4632-a473-2c66ab425714" />
 

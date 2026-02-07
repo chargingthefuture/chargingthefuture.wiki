@@ -13,7 +13,7 @@
 3. Comment on TSE Quora posts
 4. Send me the Quora profile URL of TIs you think would benefit from joining (DM me the URL or comment with the URL)
 
-### 📊 App Stats
+### 📊 Weekly App Stats
 
 <img width="735" alt="screencapture-app-chargingthefuture-admin-weekly-performance-2026-02-06-19_10_31" src="https://github.com/user-attachments/assets/29adced0-4ecf-475c-9178-5131972a5d7e" />
 
@@ -46,7 +46,7 @@
 - The app is steadily growing in parallel there will be in-person meet-ups.
 - Work with TIs to establish a gated TI-only community: all TIs welcome regardless of current income or housing circumstances
 
-### 📊 App Stats
+### 📊 Weekly App Stats
 - We had fewer app sign-ups than last week. But sign-ups nonetheless, which means a growing community.
 - Two of our members contributed last week. And this means the TSE app gets to live another month!:) [Friendly reminder, if you can contribute to, please do. This is a 100% community backed initiative](https://github.com/chargingthefuture/mono/wiki/How-you-can-help).
 
@@ -65,7 +65,7 @@
 - The app is steadily growing in parallel there will be in-person meet-ups.
 - Work with TIs to establish a gated TI-only community: all TIs welcome regardless of current income or housing circumstances
 
-### 📊 App Stats
+### 📊 Weekly App Stats
 This week was exceptional for week-over-week growth. We had a 200% increase in new sign-ups. Thank you! If you know of any TIs you would like to recommend to sign up, DM or reply to a post with their Quora profile URL, and I will invite them.
 <img width="778" alt="screencapture-app-chargingthefuture-admin-weekly-performance-2026-01-24-14_21_15" src="https://github.com/user-attachments/assets/0bc2952c-382a-4666-a09c-de6f3b45f04d" />
 
@@ -78,7 +78,7 @@ This week was exceptional for week-over-week growth. We had a 200% increase in n
 ### 🔍 Upcoming Focus
 - The app is steadily growing in parallel I will try to coordinate in-person meet-ups.
 
-### 📊 App Stats
+### 📊 Weekly App Stats
 The TI Skills Economy app had a good week, while we had fewer sign-ups from the previous week, there was 8% sign up growth.
 
 <img width="858" alt="screencapture-app-chargingthefuture-admin-weekly-performance-2026-01-17-11_35_46" src="https://github.com/user-attachments/assets/b483b6e0-99b7-4afe-8920-b0fa26c79977" />
@@ -98,7 +98,7 @@ The TI Skills Economy app had a good week, while we had fewer sign-ups from the 
 - Continue recruiting TI Directory profiles to grow the workforce.
 - Run Town Hall sessions on Signal and Chyme.
 
-### 📊 App Stats
+### 📊 Weekly App Stats
 The TI Skills Economy app had another exceptional week, with everything in the green. Thank you for joining!
 
 <img width="860" alt="screencapture-app-chargingthefuture-admin-weekly-performance-2026-01-10-11_10_46" src="https://github.com/user-attachments/assets/2c0ac7a1-7e4e-46ef-87d9-a1b8a24a5589" />
@@ -118,7 +118,7 @@ The TI Skills Economy app had another exceptional week, with everything in the g
 - Continue recruiting TI profiles to grow the workforce.
 - Run Town Hall sessions on Signal and Chyme.
 
-### 📊 App Stats
+### 📊 Weekly App Stats
 Notice there is a difference in Total Users, Verified Users, and Approved Users. The most important is the Approved Users. The Total Users is a nice metric to look at, but not everyone who signs up is a TI. Approved Users are individuals who passed the basic litmus test of being a TI and have access to all features of the app. Verified status is the next level in user status, more information here: https://github.com/chargingthefuture/mono/wiki/verified-profiles.
 
 <img width="767" alt="screencapture-app-chargingthefuture-admin-weekly-performance-2026-01-03-13_17_03" src="https://github.com/user-attachments/assets/983a59a9-2e2a-4571-b6fe-1974e61cf4fb" />
@@ -150,7 +150,7 @@ Notice there is a difference in Total Users, Verified Users, and Approved Users.
 - Continue recruiting TI profiles to grow the workforce.
 - Run Town Hall sessions on Signal and Chyme.
 
-### 📊 App Stats
+### 📊 Weekly App Stats
 <img src="images/screenshot-1.png" alt="Weekly app performance for week December 20-26, 2025" width="860">
 
 ### 📊 Workforce Recruiter Stats

@@ -1,5 +1,22 @@
 # Welcome to the Weekly State of the TI Skills Economy!
 
+## Week 17: Ending February 6, 2026
+
+- Compared to last week, we had a 200% increase in sign-ups. This is exciting. If we average the week-over-week sign-ups, we hit at least 13% growth every week. If we continue this way, we can potentially reach an upwards of 50,000 human trafficking survivors. I am grateful to everyone who has joined thus far. 
+
+- As announced on January 26, 2026, perps stole my phone and have restricted my ability to earn income, and so I am limited in how often I can post. But TSE will continue. Thank you to last week's contributors. There are enough funds to cover the hosting costs for the next 30 days. If you can contribute, please do so. Worst-case scenario, the app goes offline until the funds are raised to cover the hosting costs. [More details here](https://github.com/chargingthefuture/mono/wiki/How-you-can-help).
+
+### Ways to have the TI Skills Economy grow:
+
+1. Sign up for the app: [Psyop-Free Economy | Survivor Support Platform](http://chargingthefuture.com/)
+2. Upvote TSE Quora posts
+3. Comment on TSE Quora posts
+4. Send me the Quora profile URL of TIs you think would benefit from joining (DM me the URL or comment with the URL)
+
+### 📊 App Stats
+
+<img width="735" alt="screencapture-app-chargingthefuture-admin-weekly-performance-2026-02-06-19_10_31" src="https://github.com/user-attachments/assets/29adced0-4ecf-475c-9178-5131972a5d7e" />
+
 ## Week 16: Ending January 30, 2026
 
 ### Ways to have the TI Skills Economy grow:

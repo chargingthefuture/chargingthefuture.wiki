@@ -9,6 +9,7 @@
 
 ***
 ### Insights
+* [Changing the colloquial name for group vigilantes](https://github.com/chargingthefuture/mono/wiki/changing-the-colloquial-name-for-group-vigilantism)
 * [TSE Baseline Explained](https://github.com/chargingthefuture/mono/wiki/TSE-Baseline)
 * [How to live free](https://github.com/chargingthefuture/mono/wiki/Time-to-live-free)
 * [Clinical Trials](https://github.com/chargingthefuture/mono/wiki/TIs-in-need-of-work,-try-clinical-trials)

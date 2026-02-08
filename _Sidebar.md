@@ -31,12 +31,6 @@ Social audio conversations away from perps
 
 ***
 
-### CompareNotes:
-Document patterns, incidents, and share evidence with the community
-* []()
-
-***
-
 ### Directory
 Build genuine professional connections away from manipulation
 * []()

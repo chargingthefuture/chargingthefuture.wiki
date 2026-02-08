@@ -1,4 +1,4 @@
-For the past year, I've been juggling a job (amongst a staff of Specterati members) while dealing with harassment outside of work from the Speceterati, which led to my termination without cause last month. This has made it challenging for me to cover the full hosting costs for the TI Skills Economy app, which is a crucial tool for our community.
+For the past year, I've been juggling a job (amongst a staff of Specterati members) while dealing with harassment outside of work from the Speceterati, which led to my termination without cause last month. This has made it challenging for me to cover the hosting costs for the TI Skills Economy app, which is a crucial tool for our community.
 
 Currently, we have 36 people signed up, with 21 appearing to be genuine Targeted Individuals (the 15 people won't gain access until they provide their Quora profile).
 

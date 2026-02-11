@@ -8,7 +8,7 @@ In the next few days, the above apps will be removed. Leaving the following apps
 
 * Chyme: social audio for TIs
 * Directory: find talented TIs to exchange skills, goods, and services
-* GentlePulse: mediations
+* GentlePulse: meditations
 * LightHouse: Airbnb for TIs
 * SocketRelay: Craigslist for TIs
 * SupportMatch: Pair with psyop-free people for friendship or collaboration

@@ -4,7 +4,7 @@ I have been reviewing the app's features and have decided to remove the apps Mec
 
 * CompareNotes and LostMail: I have decided on a better way to reach their objectives. An announcement about how these issues will be addressed in the near future. CompareNotes was an app that intended to have legitimate resources and information surface above misinformation and disinformation, an alternative to Quora, where legitimate Targeted posts are marked as conspiracy theories or are deleted. And LostMail as a starting point to find a solution to mail fraud against Targets.
 
-In the next few days, the apps will be removed. Leaving the following apps:
+In the next few days, the above apps will be removed. Leaving the following apps:
 
 * Chyme: social audio for TIs
 * Directory: find talented TIs to exchange skills, goods, and services

@@ -1,7 +1,5 @@
 # Welcome to the Weekly State of the TI Skills Economy!
 
-# Welcome to the Weekly State of the TI Skills Economy!
-
 ## Week 18: Ending February 13, 2026
 
 - This week, I removed a few unused features to make way for new features that will be implemented based on feedback and app usage. An announcement of what is new in the near future. In the meantime, welcome to the new people who have joined this week. We had fewer sign-ups this week than last. But what is important is our continued growth and support of each other.

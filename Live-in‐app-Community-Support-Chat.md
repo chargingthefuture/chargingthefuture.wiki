@@ -2,7 +2,7 @@
 
 As seen in the weekly app stats, as of today, 57 people have signed up, with only 32 of them having provided their Quora handle. Therefore, there are 25 people who sign up but cannot use any features of the app. It seems as though they are having an issue discovering what their Quora handle/profile is.
 
-<img width="886" height="273" alt="Screenshot 2026-02-15 11 44 11 AM" src="https://github.com/user-attachments/assets/f1270158-15c6-4838-a923-ddf2cf7ef372" />
+<img width="886" alt="Screenshot 2026-02-15 11 44 11 AM" src="https://github.com/user-attachments/assets/f1270158-15c6-4838-a923-ddf2cf7ef372" />
 
 To solve this problem, I have added live in-app chat. With this feature, anyone can post their questions and get a live response back from me, or any other community member who opts in to participate in the chat. As a global community, it is not possible for me to provide 24/7 customer support. With live chat, we can collectively get our questions answered faster and in any time zone. Anyone participating in the chat is doing so voluntarily. 
 

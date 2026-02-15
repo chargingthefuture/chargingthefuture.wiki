@@ -18,4 +18,4 @@ Key Rules:
 
 <img width="1100" alt="Screenshot 2026-02-15 11 40 51 AM" src="https://github.com/user-attachments/assets/f0678f84-0f69-4b02-aa7d-a10df2f6ad56" />
 
-_Note: There are a few bugs in the chat, which I am working on. For example, the username says anonymous, but nothing is anonymous about the chat; I can see who sends any message, and working on fixing the UI issue._
+_Note: There are a few bugs in the chat, which I am working on. For example, the username says anonymous, but nothing is anonymous about the chat; I can see who sends any message, and working on fixing the UI issue. *Second, the close chat button comes and goes. This will also be fixed.*_

@@ -4,7 +4,7 @@ I replied to the below post in thread. Sharing again here.
 
 My response:
 
-*There could be. But since they want you to believe that there are cameras are likely not there. There is different tech they can use. Using cameras leaves physical evidence. And they want us to look crazy by saying there are cameras and when people look they cannot find any. They also want you to obsess about the cameras. To go in circles about it. Cameras or not, it does not matter. What matters is their economy. That is why they can do what they do.*
+*There could be. But since they want you to believe that there are cameras, they are likely not there. There is different tech they can use. Using cameras leaves physical evidence. And they want us to look crazy by saying there are cameras and when people look they cannot find any. They also want you to obsess about the cameras. To go in circles about it. Cameras or not, it does not matter. What matters is their economy. That is why they can do what they do.*
 
 Why I am sharing this post here:
 STOP CARING ABOUT THE CAMERAS lol. Beyond it being a human rights violation, do not care. It is a distraction. The only thing that matters is their economy. That is why they can exist. It is organized crime.

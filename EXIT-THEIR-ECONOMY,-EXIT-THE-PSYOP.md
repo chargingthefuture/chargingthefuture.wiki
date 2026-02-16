@@ -14,3 +14,6 @@ They have punched me in the face twice both of these scripted events played out 
 “There are cameras” is a distraction tactic. If cameras mattered then the second time I got punched in the face there would have been consequences. Second if cameras mattered none of the street stalking would be done as it is clear as day the people circling a TI harassing and causing chaos.
 
 Do not get distracted. EXIT THEIR ECONOMY, EXIT THE PSYOP.
+
+Post on Quora
+https://tiskillsnetwork.quora.com/Richard-Lane-https-www-quora-com-profile-Richard-Lane-405-EXIT-THEIR-ECONOMY-EXIT-THE-PSYOP-I-replied-to-the-be

@@ -1,5 +1,3 @@
-**EXIT THEIR ECONOMY, EXIT THE PSYOP. **
-
 I replied to the below post in thread. Sharing again here.
 
 ![image](https://github.com/user-attachments/assets/400711b1-9819-44f7-a04d-94fbc2832517)

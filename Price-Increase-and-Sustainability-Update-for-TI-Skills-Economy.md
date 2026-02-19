@@ -1,29 +1,29 @@
 # A Necessary Step to Keep Our Platform Running
 I'm writing to share an important update about the TI Skills Economy app's pricing and sustainability. Effective March 1, 2026, the subscription price will increase from $1/month to $2/month (or $24/year).
 
-# # What This Means for You
+## What This Means for You
 If you're already a member, your pricing is locked forever. This is a commitment I'm making to our community. As long as you keep your account active—even if you're not using the app regularly—you'll continue paying the same amount you signed up for. You never have to worry about price increases. If you need to step away, you can leave your account open without paying anything and return later at your original rate.
 
 New members signing up after March 1st, 2026, will pay the new rate. Your pricing locks in on the day you join, so you'll always know exactly what you're paying. I choose forever pricing and an affordable rate as a thank you to showing your support early on. And for being pioneers of the world's first psyop-free economy.
 
-# # Why This Increase Matters
+### Why This Increase Matters
 I want to be transparent about what's happening behind the scenes. Without this price increase, the app will go offline. The hosting costs are no longer sustainable on the current pricing structure, given the Specterati interference and harassment.
 
 When the app goes offline, we lose something critical: new people can't sign up and discover this resource. Every day the platform isn't available, potential members in our community miss the opportunity to connect, build skills, and support each other.
 
-# # How You Can Help (In Any Way You Can)
+### How You Can Help (In Any Way You Can)
 I understand that we are all survivors of human trafficking and trafficking-related trauma. Not everyone has the financial means to contribute, and that's okay. Here's how you can help, whatever your situation:
 
-## ## If You Can Contribute Financially
+### If You Can Contribute Financially
 Please consider upgrading to the new $2/month rate or making a one-time contribution. Every dollar directly extends the time the app stays online and accessible.
 
-## ## If You Can't Contribute Financially
+### If You Can't Contribute Financially
 Please help us grow. Upvote and comment on Quora posts about the TI Skills Economy. Share your genuine experience using the app. More visibility means more members, which makes the platform sustainable for everyone. Your voice matters.
 
-## ## If You're Using the App but Struggling Financially
+### If You're Using the App but Struggling Financially
 ****Keep using it****. I'm committed to covering costs for those who genuinely cannot pay—I'm donating plasma to generate additional funds, and I'll continue to do whatever it takes.
 
-The Bigger Picture
+## The Bigger Picture
 Right now, we have 60 members with 33 active. That tells me this app is needed. But we can't grow if the platform keeps going offline.
 
 When we have enough funding, the app stays online, and new members can join. When we don't, it goes offline temporarily. Each cycle we miss is a missed opportunity to reach someone who desperately needs this community.

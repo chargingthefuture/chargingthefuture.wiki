@@ -1,4 +1,4 @@
-# # A Necessary Step to Keep Our Platform Running
+# A Necessary Step to Keep Our Platform Running
 I'm writing to share an important update about the TI Skills Economy app's pricing and sustainability. Effective March 1, 2026, the subscription price will increase from $1/month to $2/month (or $24/year).
 
 # # What This Means for You

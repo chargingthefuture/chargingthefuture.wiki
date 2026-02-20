@@ -3,7 +3,11 @@
 I'm writing to share an important update about the TI Skills Economy app's pricing and sustainability. Effective March 1, 2026, the subscription price will increase from $1/month to $2/month (or $24/year).
 
 ## What This Means for You
-If you're already a member, your pricing is locked forever. This is a commitment I'm making to our community. As long as you keep your account active—even if you're not using the app regularly—you'll continue paying the same amount you signed up for. You never have to worry about price increases. If you need to step away, you can leave your account open without paying anything and return later at your original rate.
+If you're already a member, your pricing is locked forever. This change has no impact on you.
+
+_If you have not signed up yet, now is the time, so you too can have the /month forever pricing._
+
+This is a commitment I'm making to our community. As long as you keep your account active—even if you're not using the app regularly—you'll continue paying the same amount you signed up for. You never have to worry about price increases. If you need to step away, you can leave your account open without paying anything and return later at your original rate.
 
 New members signing up after March 1st, 2026, will pay the new rate. Your pricing locks in on the day you join, so you'll always know exactly what you're paying. I choose forever pricing and an affordable rate as a thank you to showing your support early on. And for being pioneers of the world's first psyop-free economy.
 

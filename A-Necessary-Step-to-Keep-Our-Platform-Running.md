@@ -5,7 +5,7 @@ I'm writing to share an important update about the TI Skills Economy app's prici
 ## What This Means for You
 If you're already a member, your pricing is locked forever. This change has no impact on you.
 
-_If you have not signed up yet, now is the time, so you too can have the /month forever pricing._
+_If you have not signed up yet, now is the time, so you too can have the $1/month forever pricing._
 
 This is a commitment I'm making to our community. As long as you keep your account active—even if you're not using the app regularly—you'll continue paying the same amount you signed up for. You never have to worry about price increases. If you need to step away, you can leave your account open without paying anything and return later at your original rate.
 

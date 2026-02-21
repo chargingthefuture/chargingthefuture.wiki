@@ -1,4 +1,4 @@
-" Latest update: [https://github.com/chargingthefuture/chargingthefuture/wiki/A-Necessary-Step-to-Keep-Our-Platform-Running](https://github.com/chargingthefuture/chargingthefuture/wiki/A-Necessary-Step-to-Keep-Our-Platform-Running)
+_Latest update: [https://github.com/chargingthefuture/chargingthefuture/wiki/A-Necessary-Step-to-Keep-Our-Platform-Running](https://github.com/chargingthefuture/chargingthefuture/wiki/A-Necessary-Step-to-Keep-Our-Platform-Running)_
 
 For the past year, I've been juggling a job (amongst a staff of Specterati members) while dealing with harassment outside of work from the Speceterati, which led to my termination without cause last month. This has made it challenging for me to cover the hosting costs for the TI Skills Economy app, which is a crucial tool for our community.
 
@@ -16,9 +16,9 @@ And of the 21 with access, 21 are logging in every day.
 
 _As of January 9, 2026, the last calculation of weekly stats. [Weekly stats are calculated every Saturday and found here](https://github.com/chargingthefuture/mono/wiki/Weekly-State-of-the-TI-Skills-Economy)._
 
-This means the TI Skills Economy is something that is wanted.
+This means the TI Skills Economy is desired.
 
-This app has the potential to foster self-sufficiency and employment within our community. However, hosting services are not free, and I've been covering these costs on my own.
+This app has the potential to foster self-sufficiency and employment within our community. However, hosting services are not free, and I've been covering these costs myself.
 
 I believe that if we all contribute in some way, we can make this app sustainable and beneficial for everyone. Some of us may be able to contribute financially, while others might offer their support through upvoting and commenting on Quora posts. I am personally donating plasma to generate additional funds, but I can't do this alone.
 

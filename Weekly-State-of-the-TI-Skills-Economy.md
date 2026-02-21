@@ -1,5 +1,16 @@
 # Welcome to the Weekly State of the TI Skills Economy!
 
+## Week 19: Ending February 20, 2026
+
+- Last week, I removed unused features. There is one more feature that will be removed, and that is SupportMatch. There is no usage of it. Keep in mind, this is a community-driven product, and so in the future, if there is demand, I can rebuild it.
+- With the less-in-demand features removed, I have begun an app re-design that I believe will increase engagement. My estimate is that it will take about two weeks before I can launch the product.
+- I announced this week the price increase that will take effect on March 1, 2026. Details here: [https://github.com/chargingthefuture/chargingthefuture/wiki/A-Necessary-Step-to-Keep-Our-Platform-Running](https://github.com/chargingthefuture/chargingthefuture/wiki/A-Necessary-Step-to-Keep-Our-Platform-Running)
+
+### 📊 Weekly App Stats
+
+<img width="858" alt="screencapture-app-chargingthefuture-admin-weekly-performance-2026-02-21-08_59_12" src="https://github.com/user-attachments/assets/e8097681-caf1-47eb-8eb0-d5885e0afaa4" />
+
+
 ## Week 18: Ending February 13, 2026
 
 - This week, I removed a few unused features to make way for new features that will be implemented based on feedback and app usage. An announcement of what is new in the near future. In the meantime, welcome to the new people who have joined this week. We had fewer sign-ups this week than last. But what is important is our continued growth and support of each other.

@@ -9,7 +9,7 @@ This was yet another reminder I need to keep the contribution ask low, as diffic
 
 This is what will happen for the foreseeable future. When hosting costs are not covered the app goes down. And when it does there will be a landing page, asking for TIs that have not signed up yet, to join the waitlist. When the app is back up, they will receive a notice to sign up to immediately start using services.
 
-This is a much better solution to include everyone and not miss on any momentum in connecting the 5 million TIs globally. Let me know your thoughts!
+This is a much better solution to include everyone and not miss on any momentum in connecting the 5 million TIs globally. Let me know your thoughts.
 
 Hang in there TIs!
 

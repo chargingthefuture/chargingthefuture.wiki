@@ -16,6 +16,10 @@ Here is a primer to what begins next week, as well as, a preview to the new feat
 
 EXIT THEIR ECONOMY, EXIT THE PSYOP
 
+Post on Quora
+
+https://tiskillsnetwork.quora.com/Welcome-to-the-weekly-State-of-the-TI-Skills-Economy-February-28-2026-Starting-today-onwards-it-will-be-less-about-me
+
 ## Week 19: Ending February 20, 2026
 
 - Last week, I removed unused features. There is one more feature that will be removed, and that is SupportMatch. There is no usage of it. Keep in mind, this is a community-driven product, and so in the future, if there is demand, I can rebuild it.

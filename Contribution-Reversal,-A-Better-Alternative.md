@@ -5,7 +5,7 @@ But have thought of a new idea.
 
 Today the Specterati sent a letter denying me public assistance stating I am actively receiving benefits in a different state and did not disclose which state I am alleging receiving benefits. In addition to this lie, they stated I visited their office this week in person, which is a lie and also did not disclose who I allegedly met with and what topic was discussed.
 
-This was yet another reminder I need to keep the contribution ask low as difficult as it is for me. It is just as difficult for all other TIs. And so I am reversing the above announcement.
+This was yet another reminder I need to keep the contribution ask low, as difficult as it is for me. It is just as difficult for all other TIs. And so I am reversing the above announcement.
 
 This is what will happen for the foreseeable future. When hosting costs are not covered the app goes down. And when it does there will be a landing page, asking for TIs that have not signed up yet, to join the waitlist. When the app is back up, they will receive a notice to sign up to immediately start using services.
 

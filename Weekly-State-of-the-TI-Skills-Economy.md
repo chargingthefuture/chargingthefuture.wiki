@@ -2,7 +2,7 @@
 
 ## Week 20: Ending February 27, 2026
 
-Starting today onwards, it will be less about metrics and a discussion on the economy’s activities, which are measured in the GDP.
+Starting today onwards, it will be less about app metrics and a discussion on the economy’s activities, which are measured in the GDP.
 
 The weekly performance metrics of the app will still be open for viewing in-app for all members.
 

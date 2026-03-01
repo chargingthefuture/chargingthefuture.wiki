@@ -2,19 +2,22 @@
 
 ## Week 20: Ending February 27, 2026
 
-Starting today onwards it will be less about metrics and a discussion on the economy’s activities which are measured in the GDP.
+Starting today onwards, it will be less about metrics and a discussion on the economy’s activities, which are measured in the GDP.
 
 The weekly performance metrics of the app will still be open for viewing in-app for all members.
 
-Within the next few days the app will go offline as there are no funds to cover the hosting cost. Whenever this happens a temporary “sign up sheet” landing page will be available for new TIs to add their names to the waitlist and be notified when they can sign up. More details here:
+Within the next few days, the app will go offline as there are no funds to cover the hosting cost. Whenever this happens, a temporary “sign up sheet” landing page will be available for new TIs to add their names to the waitlist and be notified when they can sign up. More details here:
 [Contribution Reversal, A Better Alternative](https://github.com/chargingthefuture/chargingthefuture/wiki/Contribution-Reversal,-A-Better-Alternative).
 
-For existing members, while the app is down, we can still put in the work. Your data is not loss. And I will manage the TI Skills Economy the old school way —using spreadsheets. And then data enter the info from the spreadsheets back to the app. Then when the app goes online, no time has passed!
+For existing members, while the app is down, we can still put in the work. Your data is not lost. And I will manage the TI Skills Economy the old school way —using spreadsheets. And then data enter the info from the spreadsheets back to the app. Then, when the app goes online, no time has passed!
 
-Here is a primer to what begins next week, as well as, a preview to the new feature that will be coded into the app:
+Here is a primer on what begins next week, as well as a preview of the new feature that will be coded into the app:
 [What I Am Building, Post 1 of 15](https://tiskillsnetwork.quora.com/What-I-Am-Building-Post-1-of-15)
 
 EXIT THEIR ECONOMY, EXIT THE PSYOP
+
+Reference: Waitlist Landing Page
+<img width="1920" alt="screencapture-chargingthefuture-2026-03-01-11_07_28" src="https://github.com/user-attachments/assets/1de5c8e1-4b92-4e1d-badf-1aa402eaa5a3" />
 
 Post on Quora
 

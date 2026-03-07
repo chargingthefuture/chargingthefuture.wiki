@@ -15,7 +15,7 @@ It is Saturday March 7, 2026 and the Weekly State of the TI Skills Economy. An u
 * Mood 😁: anonymous mood check-ins to improve the app
 * SocketRelay 🔂: mutual aid
 
-At this time the features are implemented but I am testing and making design changes to make the app as usable as possible. The app will be launched via web browser. And after that is working well, the Android app will be released. As mentioned previously there will be no iOS app as it would be interfered with by the Speceterati. 
+At this time the features are implemented but I am testing and making design changes to make the app as usable as possible. The app will be launched via web browser. And after that is working well, the Android app will be released. As mentioned previously there will be no iOS app as it would be interfered with by the Speceterati.
 
 ## Week 20: Ending February 27, 2026
 

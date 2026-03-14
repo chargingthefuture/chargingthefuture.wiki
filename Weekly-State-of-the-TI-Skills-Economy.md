@@ -1,8 +1,17 @@
 # Welcome to the Weekly State of the TI Skills Economy!
 
+## Week 22: Ending March 13, 2026
+
+As mentioned in previous updates, when there have not been enough contributions for the month prior, new signups to the app are disabled, as contributions are used to cover the hosting costs. That is the case at the moment. As a placeholder, there is a temporary landing page that goes up for individuals to sign up to be waitlisted. And when the app is live again, they will be granted access.
+
+* For those who have not signed up, go to https://chargingthefuture.com. And complete the online form. When the app is live, you will be invited in.
+* For those who have already signed up, your data is safe. And nothing has changed, once I can cover the hosting costs or contributions come in, the app will be back online. And you will be notified.
+
+Let me know of any questions. And hang in there!
+
 ## Week 21: Ending March 6, 2026
 
-It is Saturday March 7, 2026 and the Weekly State of the TI Skills Economy. An upgrade is underway of the app. Here will be most of the features:
+It is Saturday, March 7, 2026, and the Weekly State of the TI Skills Economy. An upgrade is underway for the app. Here will be most of the features:
 * Chyme 🎙️: social audio
 * TrustTransport 📦🚕: people & package transport/delivery
 * Directory 📇: people & skills directory

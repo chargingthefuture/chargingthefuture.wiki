@@ -7,7 +7,9 @@ As mentioned in previous updates, when there have not been enough contributions 
 * For those who have not signed up, go to https://chargingthefuture.com. And complete the online form. When the app is live, you will be invited in.
 * For those who have already signed up, your data is safe. And nothing has changed, once I can cover the hosting costs or contributions come in, the app will be back online. And you will be notified.
 
-Let me know of any questions. And hang in there!
+Let me know of any questions. And hang in there! Below is a preview of the app design change:
+
+<img width="1905" alt="Screenshot 2026-03-14 6 24 46 PM" src="https://github.com/user-attachments/assets/abdc4ae4-8620-4f99-b61d-6627d9546d2d" />
 
 ## Week 21: Ending March 6, 2026
 

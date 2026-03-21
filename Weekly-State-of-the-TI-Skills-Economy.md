@@ -1,5 +1,9 @@
 # Welcome to the Weekly State of the TI Skills Economy!
 
+## Week 23: Ending March 21, 2026
+
+No new updates for this week.
+
 ## Week 22: Ending March 13, 2026
 
 As mentioned in previous updates, when there have not been enough contributions for the prior month, new signups to the app are disabled, as contributions are used to cover hosting costs. That is the case at the moment. As a placeholder, a temporary landing page goes up for individuals to sign up for waitlisting. And when the app is live again, they will be granted access.

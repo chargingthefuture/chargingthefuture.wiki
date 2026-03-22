@@ -19,6 +19,7 @@ Let me know of any questions. And hang in there! Below is a preview of the app d
 
 It is Saturday, March 7, 2026, and the Weekly State of the TI Skills Economy. An upgrade is underway for the app. Here will be most of the features:
 * Chyme 🎙️: social audio
+* LightHouse 🏘️: housing
 * TrustTransport 📦🚕: people & package transport/delivery
 * Directory 📇: people & skills directory
 * Foundation 🪛: find tradespeople

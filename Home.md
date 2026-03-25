@@ -4,7 +4,7 @@ Welcome. This wiki is the knowledge base for Charging The Future and the TI Skil
 
 ## About The App (ctf)
 
-The app in /ctf is an invite-only survivor platform built to help people live, work, and rebuild with safety, dignity, and privacy.
+The [app](https://app.chargingthefuture.com) is an invite-only survivor platform built to help people live, work, and rebuild with safety, dignity, and privacy.
 
 It brings core services into one ecosystem, including support, housing, transportation, work, and community tools. The goal is simple: reduce isolation, increase access to trusted help, and support long-term survivor stability.
 
@@ -23,7 +23,7 @@ This GitHub Wiki is the source content location.
 
 A user-friendly mirror is available at:
 
-- https://chargingthefuture.github.io/chargingthefuture/
+- https://chargingthefuture.github.io/chargingthefuture
 
 Use the mirror for easier reading and navigation. If there is any mismatch between pages, this GitHub Wiki content is canonical.
 

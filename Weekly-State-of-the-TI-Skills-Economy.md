@@ -1,5 +1,15 @@
 # Welcome to the Weekly State of the TI Skills Economy!
 
+## Week 24: Ending March 27, 2026
+
+No community updates for the week. I have been working on the app upgrade. Here are the screenshots. This upgrade is an entire rewrite of the app, not only a design change, hence the amount of time it is taking for it to be released. But progress is being made.
+
+<img width="1751" alt="1-screen" src="https://github.com/user-attachments/assets/d73bc362-9e40-4ac7-841e-d95becd723be" />
+
+<img width="1802" alt="2-screen" src="https://github.com/user-attachments/assets/231d85b3-7923-4c0c-ba1b-bf8c24f63901" />
+
+<img width="1180" alt="3-screen" src="https://github.com/user-attachments/assets/d4f9d0ba-8720-4eee-bb0f-089332722f9b" />
+
 ## Week 23: Ending March 21, 2026
 
 No new updates for this week.

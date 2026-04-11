@@ -1,5 +1,9 @@
 # Welcome to the Weekly State of the TI Skills Economy!
 
+## Week 26: Ending April 10, 2026
+
+No new updates for this week. I am still in the quality assurance testing phase of the app. Might be completed within the next 30 days. 
+
 ## Week 25: Ending April 3, 2026
 
 No new updates for this week. I am in the final stages of quality testing the app upgrade.

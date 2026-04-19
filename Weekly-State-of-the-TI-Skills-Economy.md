@@ -2,7 +2,11 @@
 
 ## Week 26: Ending April 10, 2026
 
-No new updates for this week. I am still in the quality assurance testing phase of the app. Might be completed within the next 30 days. 
+No new updates for this week. Hang in there, and I look forward to the launch of "v3" of the TI Skills Economy app. 
+
+## Week 26: Ending April 10, 2026
+
+No new updates for this week. I am still in the quality assurance testing phase of the app. It might be completed within the next 30 days. 
 
 ## Week 25: Ending April 3, 2026
 
@@ -10,7 +14,7 @@ No new updates for this week. I am in the final stages of quality testing the ap
 
 ## Week 24: Ending March 27, 2026
 
-No community updates for the week. I have been working on the app upgrade. Here are the screenshots. This upgrade is an entire rewrite of the app, not only a design change, hence the amount of time it is taking for it to be released. But progress is being made.
+No community updates for the week. I have been working on the app upgrade. Here are the screenshots. This upgrade is a full rewrite of the app, not just a design change, which is why it is taking longer to release. But progress is being made.
 
 <img width="1751" alt="1-screen" src="https://github.com/user-attachments/assets/d73bc362-9e40-4ac7-841e-d95becd723be" />
 

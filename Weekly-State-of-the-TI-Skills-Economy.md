@@ -1,5 +1,9 @@
 # Welcome to the Weekly State of the TI Skills Economy!
 
+## Week 28: Ending April 24, 2026
+
+No new updates for this week.
+
 ## Week 27: Ending April 17, 2026
 
 No new updates for this week. Hang in there, and I look forward to the launch of "v3" of the TI Skills Economy app. 

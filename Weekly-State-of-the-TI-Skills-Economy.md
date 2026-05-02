@@ -1,5 +1,9 @@
 # Welcome to the Weekly State of the TI Skills Economy!
 
+## Week 29: Ending May 1, 2026
+
+No new updates for this week.
+
 ## Week 28: Ending April 24, 2026
 
 No new updates for this week.

@@ -1,5 +1,6 @@
 ### Introduction
 * [Getting Started](https://github.com/chargingthefuture/mono/wiki/Getting-Started)
+* [App Redesign Demos](https://github.com/chargingthefuture/chargingthefuture/wiki/App-Redesign-(v3)-Demos)
 * [When the app is offline](https://github.com/chargingthefuture/chargingthefuture/wiki/Contribution-Reversal,-A-Better-Alternative)
 * [Weekly State of the TI Skills Economy](https://github.com/chargingthefuture/mono/wiki/Weekly-State-of-the-TI-Skills-Economy)
 * [Look ma, I fixed it!](https://github.com/chargingthefuture/mono/wiki/Look-ma,-I-fixed-it!)

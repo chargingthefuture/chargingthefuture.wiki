@@ -1,9 +1,9 @@
-I will use this post to link to all demos of the 17+ features of the app redesign.
+I will use this post to link to all demos of the v3 app's 17+ features.
 
 # Click through the screens at your own pace
 
 If interested in clicking through the prototype of the redesign, here it is:
-[https://survivor-thriver-marketplace.replit.app](https://survivor-thriver-marketplace.replit.app). Keep in mind the above link is temporary. Once the redesign and upgrade are released, the above will no longer work.
+[https://survivor-thriver-marketplace.replit.app](https://survivor-thriver-marketplace.replit.app). This prototype link is temporary. Once the redesign and upgrade are released, the above will no longer work.
 
 I will also be doing a series of videos. A video for each of the 17 core features. Linked below is the overview video. Each video, including the one below, uses the [demo link above](https://survivor-thriver-marketplace.replit.app).
 
@@ -21,44 +21,34 @@ https://tiskillsnetwork.quora.com/The-app-redesign-has-made-progress-Here-is-a-v
 
 # Individual Videos of Each Feature
 
-## Hub
+Hub
 
-## Chyme
+Chyme
 
-## Directory
+Directory
 
-## Feed
+Feed
 
-## Workforce
+Workforce
 
-## Skills Hunt
+Skills Hunt
 
-## Foundation
+Foundation
 
-## LightHouse
+LightHouse
 
-## SocketRelay
+SocketRelay
 
-## TrustTransport
+TrustTransport
 
-## [Peer Programming](https://drive.proton.me/urls/DNZ1G6T20M#nDgLb820Su9v)
+[Peer Programming](https://drive.proton.me/urls/DNZ1G6T20M#nDgLb820Su9v)
 
-## Mood
+Mood
 
-Comming soon
+Gentle Pulse
 
-## Gentle Pulse
+GDP
 
-Comming soon
+Service Credits
 
-## GDP
-
-Comming soon
-
-## Service Credits
-
-Comming soon
-
-## LevelUp
-
-Comming soon
+LevelUp

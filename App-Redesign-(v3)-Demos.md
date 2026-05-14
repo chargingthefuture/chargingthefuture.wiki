@@ -21,44 +21,44 @@ https://tiskillsnetwork.quora.com/The-app-redesign-has-made-progress-Here-is-a-v
 
 # Individual Videos of Each Feature
 
-Hub
+## Hub
 
-Chyme
+## Chyme
 
-Directory
+## Directory
 
-Feed
+## Feed
 
-Workforce
+## Workforce
 
-Skills Hunt
+## Skills Hunt
 
-Foundation
+## Foundation
 
-LightHouse
+## LightHouse
 
-SocketRelay
+## SocketRelay
 
-TrustTransport
+## TrustTransport
 
-Peer Programming
+## Peer Programming
 
-Mood
-
-Comming soon
-
-Gentle Pulse
+## Mood
 
 Comming soon
 
-GDP
+## Gentle Pulse
 
 Comming soon
 
-Service Credits
+## GDP
 
 Comming soon
 
-LevelUp
+## Service Credits
+
+Comming soon
+
+## LevelUp
 
 Comming soon

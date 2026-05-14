@@ -42,6 +42,7 @@ SocketRelay
 TrustTransport
 
 [Peer Programming](https://drive.proton.me/urls/DNZ1G6T20M#nDgLb820Su9v)
+Instantly match with like-minded TIs and create virtual and in-person masterminds to achieve mutual outcomes.
 
 Mood
 

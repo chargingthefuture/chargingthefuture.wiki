@@ -37,9 +37,9 @@ Foundation
 
 LightHouse
 
-SocketRelay
+[SocketRelay]()
 
-TrustTransport
+[TrustTransport](https://drive.proton.me/urls/P1SRAB5A1M#Y7GhZQ0Czrmz) Uber for TIs
 
 [Peer Programming](https://drive.proton.me/urls/DNZ1G6T20M#nDgLb820Su9v)
 Instantly match with like-minded TIs and create virtual and in-person masterminds to achieve mutual outcomes.

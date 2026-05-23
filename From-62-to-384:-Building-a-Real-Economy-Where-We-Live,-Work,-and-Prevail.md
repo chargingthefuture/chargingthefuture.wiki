@@ -13,7 +13,7 @@ Imagine a community where another TI’s skills become your lifeline, and your s
 * The Mechanic: Another member fixes cars for the community. Instead of paying a distant chain, neighbors pay in ServiceCredits. Working 30 hours a week at $35/hour (reflecting the specialized skill and tool costs). This mechanic earns $54,600 in Service Credits annually. This allows them to buy parts, upgrade their tools, and support their family, knowing their work keeps the whole community moving.
 * The Babysitter: A parent offers childcare to other parents in the group, allowing them to work or rest. Working 15 hours a week at $20/hour. This babysitter earns $15,600 in Service Credits annually. This flexible income builds trust, frees up time for everyone to contribute more, and ensures the babysitter has resources for their own needs.
 Note: ServiceCredits are not mandatory within the TI Skills Economy. You can offer free, barter, or fiat if desired. Learn more about ServiceCredits here:
-(https://youtu.be/KytNHghNtQ8?si=ww4xn8TsPxLBEgZ_)[https://youtu.be/KytNHghNtQ8?si=ww4xn8TsPxLBEgZ_]
+[https://youtu.be/KytNHghNtQ8?si=ww4xn8TsPxLBEgZ_]([https://youtu.be/KytNHghNtQ8?si=ww4xn8TsPxLBEgZ_)
 
 # The Math of Connection
 My commitment is to meet 384 TIs who are ready to be part of this.

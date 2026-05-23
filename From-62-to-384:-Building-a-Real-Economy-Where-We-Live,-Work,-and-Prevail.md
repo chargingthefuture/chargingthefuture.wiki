@@ -40,3 +40,5 @@ The future isn't built by waiting. It is built by 384 people, deciding that we a
 Are you ready to join the 384? Let's charge the future together.
 
 # EXIT THEIR ECONOMY, EXIT THE PSYOP: https://chargingthefuture.com.
+
+This post on Quora: https://tiskillsnetwork.quora.com/From-62-to-384-Building-a-Real-Economy-Where-We-Live-Work-and-Prevail

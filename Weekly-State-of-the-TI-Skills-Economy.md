@@ -2,7 +2,7 @@
 
 ## Week 33: Ending May 29, 2026
 
-No new updates for this week. Version 3 of the app is over 50% done. The next major update is that the app is ready for use. You can still sign up and use version 2 of the app at [[text](https://app.chargingthefuture.com)](https://app.chargingthefuture.com).
+No new updates for this week. Version 3 of the app is over 50% done. The next major update is that the app is ready for use. You can still sign up and use version 2 of the app at [text](https://app.chargingthefuture.com)](https://app.chargingthefuture.com).
 
 ## Week 32: Ending May 22, 2026
 

@@ -26,3 +26,6 @@ This week we merged updates to the directory web interface and Chyme chat shell,
 Survivors deserve tools that feel clear, trustworthy, and easy to use. When interfaces are predictable and well-designed, you can focus on what matters—building your skills, finding support, and connecting with others in the TI Skills Economy—without friction or confusion.
 
 These refinements reduce cognitive load and reinforce that Charging the Future is built with care and intention. Every pixel, every interaction, every word reflects our commitment to your agency and safety.
+
+Post on Quora
+https://tiskillsnetwork.quora.com/How-Charging-the-Future-is-Making-Tools-for-Survivors-Clearer-and-More-Trustworthy-Building-technology-for-survivors-of

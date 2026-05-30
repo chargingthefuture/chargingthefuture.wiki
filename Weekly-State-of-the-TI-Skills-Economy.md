@@ -4,7 +4,7 @@
 
 No new updates for this week. Version 3 of the app is over 50% done. The next major update is that the app is ready for use. You can still sign up and use version 2 of the app at [https://app.chargingthefuture.com](https://app.chargingthefuture.com).
 
-To preview what version 3 of the app will look like this is a slideshow of the screens: [(https://design-ctf-app.vercel.app/)](https://design-ctf-app.vercel.app/).
+To preview what version 3 of the app will look like this is a slideshow of the screens: [https://design-ctf-app.vercel.app](https://design-ctf-app.vercel.app).
 
 ## Week 32: Ending May 22, 2026
 

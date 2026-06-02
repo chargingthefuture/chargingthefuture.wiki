@@ -1,26 +1,18 @@
-# Product Update: Mobile Optimization and Stability
+# Product Update: Mobile Optimization and Schema Stability
 
 **Date:** June 2, 2026
 
 ## What Shipped
 
-We've released mobile-optimized layouts for Mood and GentlePulse plugins, making these tools fully accessible on phones and tablets. This means you can track your wellbeing and use our critical thinking resources wherever you are—without switching devices.
+We've expanded mobile support across five key plugins:
 
-Under the hood, we've also upgraded our error reporting system to Sentry and synchronized our PostgreSQL client versions. These changes improve how we detect and fix issues, and ensure your backups remain consistent and recoverable.
+- **ServiceCredits and Peer Programming** now have responsive phone layouts that adapt to smaller screens without sacrificing readability or functionality.
+- **TrustTransport, Foundation, and ClickLog** now display optimized interfaces on mobile devices.
+- **AI Consent Modal** button layout now stacks vertically on phones, making actions clear and accessible without cramped spacing.
+- **Schema stability improvements** to prevent data drift in production environments, ensuring reliable database operations behind the scenes.
 
 ## Why It Matters
 
-Access on your terms is part of what it means to Live, Work, and Prevail. Mobile layouts remove friction—you're not tied to a desktop to use the tools that support your clarity and agency.
+Survivors access Charging the Future across different devices—sometimes on the go, sometimes from home. Mobile-first design means you have the same clarity and control whether you're on a phone or desktop. The schema improvements ensure your data stays consistent and safe, reducing the technical friction that can interrupt your workflow.
 
-Reliable error detection and database integrity matter because your data is yours. When we know exactly what's breaking, we fix it faster. When your backups are solid, you have peace of mind.
-
-## Technical Details
-
-- **Mood and GentlePulse mobile layouts:** Responsive design for all screen sizes
-- **Sentry integration:** App-wide verbose error reporting for faster troubleshooting
-- **Database stability:** Matching PostgreSQL client versions for reliable backup and restore
-- **CI improvements:** Refined deployment watch logic to prevent false failures
-
-## What's Next
-
-We're continuing to expand mobile support across all plugins and refine our backend reliability. If you notice any issues on your phone or tablet, let us know through our support channels.
+These changes reinforce our commitment to **Live, Work, and Prevail** by making the platform work for you, wherever you are.

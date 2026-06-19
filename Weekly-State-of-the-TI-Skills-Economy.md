@@ -1,5 +1,10 @@
 # Welcome to the Weekly State of the TI Skills Economy!
 
+Version 3 of the app is live! In this upgrade, updates on the economy and the app are published at least twice a day on this wiki and its mirror: 
+(https://chargingthefuture.github.io/chargingthefuture)[https://chargingthefuture.github.io/chargingthefuture/]. Because of this, I will no longer be updating this page. For the latest updates on app features, use the mirror website of the wiki (the link above). All other updates happen within the app, for example, the "commons," which is the homepage chat, and there is also an in-app feed.
+
+Sign in or sign up to join the chat to ask any questions or leave comments!
+
 ## Week 33: Ending May 29, 2026
 
 No new updates for this week. Version 3 of the app is over 50% done. The next major update is that the app is ready for use. You can still sign up and use version 2 of the app at [https://app.chargingthefuture.com](https://app.chargingthefuture.com).

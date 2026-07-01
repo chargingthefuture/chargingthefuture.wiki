@@ -4,25 +4,20 @@
 
 ## What Shipped
 
-Three updates to TrustTransport:
+The platform released three TrustTransport updates:
 
-- **Proof capture**: Providers can now record details about a trip—photos, notes, location markers—directly in the app. This creates a timestamped record of what happened.
-- **Automatic settlement**: When a trip completes, ServiceCredits move automatically from the requester to the provider. No manual step needed.
-- **Earnings and payouts**: A new surface shows your TrustTransport earnings over time. You can request a payout whenever you're ready.
+1. **Proof capture**: Providers can now log a short reference for a trip—a photo reference, a confirmation code, or a note—and the app timestamps it automatically. No images or location data are captured; it's a redacted text reference kept for dispute evidence.
 
-Small fixes also landed:
+2. **Automatic settlement**: Service credits transfer automatically from requesters to providers upon trip completion, eliminating manual steps.
 
-- Admin back buttons now work consistently across desktop and mobile.
-- The contributions page is now navigable, with a left rail on desktop and a working nav on mobile.
-- Signed-out community posts now show the author's color tint instead of a generic purple.
-- The fundraiser banner's "Not now" button is now hidden on web.
-- Comic engine status badges now show honest draft-failure reasons instead of misleading labels.
+3. **Earnings and payouts**: A new dashboard displays TrustTransport earnings over time, allowing users to request payouts whenever desired.
+
+Additional fixes included consistent admin back buttons across devices, navigable contributions pages, improved author color indicators in community posts, and clearer comic engine status badges.
 
 ## Why It Matters
 
-Proof capture gives you control over the record. You document what happened, when, and where—on your terms. Automatic settlement means you don't have to chase credits or wonder if they'll arrive. The earnings surface lets you see what you've made and take your payout without friction.
+The documentation explains that proof capture gives users control over documentation of events. Automatic settlement removes friction from credit transfers, and the earnings surface provides transparency about compensation and payout options.
 
-## Code
+## Code Location
 
-All changes are in the main branch at https://github.com/chargingthefuture/chargingthefuture
-
+All changes are available in the main branch at https://github.com/chargingthefuture/chargingthefuture

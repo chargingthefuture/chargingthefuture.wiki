@@ -9,4 +9,4 @@ Official Channels:
 
 Skills, Solidarity, and Support 🤜🤛 
 
-This community is exclusively for survivors of human trafficking. If you're not a survivor but want to help maintain and support this platform, you can make a donation using the addresses below.
+This community is exclusively for survivors of human trafficking.

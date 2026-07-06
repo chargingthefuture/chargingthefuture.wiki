@@ -1,4 +1,5 @@
 Live, Work, and Prevail — a manifesto for survivors
+
 Who we are
 
 We are survivors. Targeted Individuals (TIs) — people subjected to organized, long-running harassment carried out by what I call the Specterati: a coordinated network that profits from surveilling, isolating, and exploiting us. I estimate at least five million of us worldwide. Each of us discovered the same pattern separately, in our own towns, jobs, and homes — and each of us was told, separately, that we were imagining it.

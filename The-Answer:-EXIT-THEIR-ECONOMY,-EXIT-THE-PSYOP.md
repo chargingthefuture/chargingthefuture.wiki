@@ -37,7 +37,7 @@ Nothing in it routes value to the people who profit from targeting us. That is t
 
 This has been done before
 
-In 1903, a persecuted community in America published a book of essays called The Negro Problem — Booker T. Washington, W.E.B. Du Bois, Charles W. Chesnutt, Wilford H. Smith, and others, writing for people who were denied jobs, housing, fair courts, and physical safety by an organized system that most of the country refused to see. The full text is free to read and download: https://www.gutenberg.org/ebooks/15041.
+In 1903, a persecuted community in America published a book of essays called The Negro Problem — Booker T. Washington, W.E.B. Du Bois, Charles W. Chesnutt, Wilford H. Smith, and others, writing for people who were denied jobs, housing, fair courts, and physical safety by an organized system that most of the country refused to combat. The full text is free to read and download: https://www.gutenberg.org/ebooks/15041.
 
 Their answer was not to wait for rescue.
 

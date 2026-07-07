@@ -66,13 +66,13 @@ Skills. An economic foundation. Leadership from within. A public record. Results
 
 ## The arithmetic of starting small
 
-We do not need five million people to begin. Today, 440 people follow our Quora community; 33 survivors have created accounts on the platform, and 70 engage with the work in some capacity. My goal is to connect with the 384 who are ready. At 384, the economic model I built shows roughly $24.66 million in annual activity — a caregiver earning $32,500 a year in ServiceCredits, a mechanic $54,600, a babysitter $15,600 — real income, from and for each other, tracked openly on the network's live economic tracker.
+We do not need five million people to begin. Today, 440 people follow our Quora community; 33 survivors have created accounts on the platform, and 70 engage with the work in some capacity. My goal is to connect with the 384 who are ready. At 384, the economic model I built shows roughly $24.66 million in annual activity — a caregiver earning 32,500 a year in ServiceCredits, a mechanic 54,600, a babysitter 15,600 — real income, from and for each other, tracked openly on the network's live economic tracker.
 
 Every repaired car, every safe ride, every hour of childcare moves value from their economy into ours. One repair, one ride, one listing — results in place of argument. The best revenge is living well, and living well together is exactly what they cannot stop. Stabilize at 384, then invite the next 1,000. Then 10,000. Then five million.
 
 ## Join
 
-1. Sign up: https://app.chargingthefuture.com/ — an email address and about two minutes. Pseudonyms welcome.
+1. Sign up: https://app.chargingthefuture.com/ — an email address and about two minutes.
 2. List one skill or resource you can offer — fixing a sink, driving, childcare, listening.
 3. Use one service from another survivor instead of buying it outside.
 4. Invite one survivor you trust.
@@ -84,15 +84,3 @@ We are moving from surviving to prevailing.
 Exit their economy. Exit the psyop.
 
 Live, Work, and Prevail.
-
----
-
-Revision notes (not part of the manifesto):
-
-- Metrics as of 2026-07-06, provided by the owner: 440 Quora followers (followers are not signed-up members); 33 unique users have created accounts; 70 total engaged unique users, including the 33. The earlier "more than 300 signed up" wording was wrong — the 300 (now 440) figure is followers.
-- Nation-state framing removed everywhere (owner directive, 2026-07-06): we are not forming a nation-state. The "Who we are" section now uses the owner's own words from the export: "I am not suggesting we form a nation state. What I am saying is that it is possible to live a decent life with less harassment, fraud and abuse if we work together."
-- Sourcing: every added line traces to the Quora export (author's own posts/answers) or the previously verified sources. The Washington and Du Bois quotations are unchanged and verified verbatim against Project Gutenberg #15041.
-- WIR (Switzerland, since 1934) and Sardex (Sardinia, since 2010) are real mutual-credit networks the author has cited as precedents in the export; kept to one sentence.
-- Deliberately excluded from the export: personal mailing address, personal email addresses, Signal invite links, donation wallet addresses, third-party member names, and clinical-trial income claims (unverifiable dollar figures; also not a platform feature).
-- The author's phrases are used in the author's first-person voice without quotation marks ("their house, their rules"; "I have yet to meet a TI who is not skilled"; "the best revenge is living well"; "from surviving to prevailing"; "What do you have to lose?" — spelling normalized from the source post). Voice convention maintained: "we" = the community, "I" = the solo builder.
-- The 1690s-writing claim, the organized-crime/human-trafficking framing, and the five-million estimate are the author's own recurring statements in the export, kept in first person.
